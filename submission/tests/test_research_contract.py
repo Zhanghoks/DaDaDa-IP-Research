@@ -101,3 +101,18 @@ def test_numerically_degenerate_fixed_effect_variance_is_reported():
         main = coefficients[(coefficients.model == model) & (coefficients.term == term)]
         assert main.inference_status.eq("estimated").all()
         assert main.se.notna().all()
+
+
+def test_median_portability_validation_detects_incorrect_objective():
+    import sys
+    import pytest
+
+    sys.path.insert(0, str(ROOT / "empirical/scripts"))
+    from baseline import compare_median_solutions
+
+    reference = table("bootstrap_median")
+    compare_median_solutions(reference.copy(), reference)
+    erroneous = reference.copy()
+    erroneous.loc[0, "Intercept"] += 100
+    with pytest.raises(RuntimeError, match="objective mismatch"):
+        compare_median_solutions(erroneous, reference)

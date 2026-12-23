@@ -41,6 +41,53 @@ def record_manifest():
     ))
 
 
+def compare_median_solutions(actual, expected):
+    """Validate equivalent LP optima and the manuscript's estimand.
+
+    Median regression can have multiple parameter vectors with exactly the
+    same absolute-deviation loss. Check each full-rank bootstrap draw against
+    the same design and both coefficient vectors, then compare the reported
+    RawRecord percentile endpoints. Other parameter-vector differences are
+    explicitly logged as diagnostics.
+    """
+    from patsy import dmatrices
+
+    sample = pd.read_csv(RESULT_FILES["api"], low_memory=False)
+    response, design = dmatrices(
+        "lnP~RawRecord+Score+Reason+Interval+C(market)+C(task)",
+        sample, return_type="dataframe"
+    )
+    if list(actual.columns) != list(design.columns):
+        raise RuntimeError("Median bootstrap model terms do not match its design")
+    matrix = design.to_numpy()
+    y = response.to_numpy().ravel()
+    rng = np.random.default_rng(42)
+    draws = []
+    for _ in range(999):
+        indices = rng.integers(len(y), size=len(y))
+        if np.linalg.matrix_rank(matrix[indices]) == matrix.shape[1]:
+            draws.append(indices)
+    if len(draws) != len(actual) or len(actual) != len(expected):
+        raise RuntimeError("Median bootstrap draw alignment cannot be established")
+    # The solver reported success on all full-rank draws. If this is no
+    # longer true, explicit draw identities must be supplied before comparison.
+    left, right = actual.to_numpy(float), expected.to_numpy(float)
+    if not np.isfinite(left).all() or not np.isfinite(right).all():
+        raise RuntimeError("Nonfinite median bootstrap coefficient")
+    differing = np.flatnonzero(~np.isclose(left,right,rtol=1e-6,atol=1e-8).all(axis=1))
+    for index in range(len(draws)):
+        draw = draws[index]
+        loss_left = np.abs(y[draw] - matrix[draw] @ left[index]).sum()
+        loss_right = np.abs(y[draw] - matrix[draw] @ right[index]).sum()
+        if not np.isclose(loss_left,loss_right,rtol=1e-8,atol=1e-7):
+            raise RuntimeError(f"Median bootstrap objective mismatch at draw row {index}")
+    q_left = actual.RawRecord.quantile([.025,.975]).to_numpy()
+    q_right = expected.RawRecord.quantile([.025,.975]).to_numpy()
+    if not np.allclose(q_left,q_right,rtol=1e-6,atol=1e-8):
+        raise RuntimeError(f"Median bootstrap RawRecord interval mismatch: {q_left} vs {q_right}")
+    print(f"Median bootstrap: {len(draws)} objectives and RawRecord interval match; "
+          f"{len(differing)} rows differ in equivalent solution vectors")
+
 def compare_portable(reference):
     """Compare all deterministic data and estimates; diagnose unstable specifications.
 
@@ -54,6 +101,9 @@ def compare_portable(reference):
         old = pd.read_csv(expected, low_memory=False, keep_default_na=False)
         if list(actual.columns) != list(old.columns) or len(actual) != len(old):
             raise RuntimeError(f"Shape mismatch: {name}")
+        if name == "bootstrap_median":
+            compare_median_solutions(actual,old)
+            continue
         # Numerically separated Poisson specifications are explicitly diagnostic.
         # Compare their identities and convergence/large-condition diagnostics,
         # rather than demand unstable coefficients to be portable.

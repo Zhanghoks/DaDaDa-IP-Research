@@ -65,3 +65,5 @@ Notebook 可在 empirical/notebooks 直接打开并依次执行。REBUILD=False 
 本轮全量审计覆盖 290 项北京、浙江正价按次候选。任务、输出、排除原因及原始文本定位保存在 empirical/api_adjudication.csv，价格在任务及输出判定之后关联。辅助审读不是独立人工双标。empirical/pair_assisted_review.csv 记录固定种子抽取样本及低文本相似 A 级候选的辅助核查；正式候选和独立复核材料分别见 candidates.csv 和 pair_qc.csv。trial_state 区分规则确认、待定、未观察与免费挂牌，主模型排除待定；rights.csv 按用途保留明确许可的极性及未知状态。价格主样本核验单一收费及原价重算。历史版本的结果与判断保留于 Git 基线。
 
 `make test` 默认读取正式摘要清单并检查当前产物，不会更新期望值。新一轮有效分析变更后，在核查新结果及论文的前提下，可明确使用 `python run.py --refresh-baseline` 生成新的已验收摘要。CI 运行时先校验已检出的摘要，独立保存提交中的结果，随后重算并比较分类值和稳定数值（相对误差 1e-6、绝对误差 1e-8）。对已明确分离的计数诊断仅检查规格、样本及病态条件，避免赋予其数值推断意义。公开数据来源与适用第三方许可见 [research/licenses](research/licenses/README.md)。
+
+中位数 Bootstrap 采用绝对损失线性规划，多个系数解可能取得相同目标值。跨平台验收按相同种子和满秩抽样逐次计算绝对损失，并严格比较正文的 RawRecord 百分位区间；等价参数向量差异单独记录，原始重抽向量均保留。任何损失或报告区间不一致均报错。
