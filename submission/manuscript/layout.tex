@@ -1,0 +1,45 @@
+% !TEX program = xelatex
+\documentclass[UTF8,zihao=-4,a4paper,fontset=none]{ctexart}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Songti SC}{
+  \setCJKmainfont[AutoFakeBold=2]{Songti SC}
+  \setCJKsansfont[AutoFakeBold=2]{PingFang SC}
+  \setCJKmonofont{PingFang SC}
+}{
+  \setCJKmainfont[AutoFakeBold=2]{Noto Serif CJK SC}
+  \setCJKsansfont[AutoFakeBold=2]{Noto Sans CJK SC}
+  \setCJKmonofont{Noto Sans CJK SC}
+}
+\usepackage[a4paper,left=2.4cm,right=2.4cm,top=2.45cm,bottom=2.35cm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,longtable,graphicx,ragged2e,needspace}
+\usepackage[font=small,labelfont=bf,skip=5pt]{caption}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={数据交易中的信息边界设计与价值保护},pdfsubject={基于 DaDaDa 跨平台数据市场的实证研究},bookmarksopen=true}
+\setlength{\parindent}{2\ccwd}
+\setlength{\parskip}{0pt}
+\linespread{1.20}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{3pt}
+\setlength{\LTpre}{8pt}
+\setlength{\LTpost}{8pt}
+\renewcommand{\arraystretch}{1.19}
+\ctexset{
+ section={format=\Large\bfseries\raggedright,beforeskip=1.5ex plus .3ex,afterskip=.8ex},
+ subsection={format=\large\bfseries\raggedright,beforeskip=1.2ex plus .2ex,afterskip=.5ex}
+}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 知识产权课程论文}
+\fancyhead[R]{\small DaDaDa 跨平台数据市场}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\newcommand{\papernote}[1]{\par\smallskip{\small\noindent\textbf{注}~#1\par}\medskip}
+\begin{document}

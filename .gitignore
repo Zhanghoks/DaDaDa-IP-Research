@@ -1,0 +1,21 @@
+.venv/
+.remember/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.synctex.gz
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+outputs/runs/*_cleancheck/
+
+submission/manuscript/build/
+
+# Local historical snapshots and generated distribution bundle
+/archive/
+/DaDaDa-课程论文与复现材料.zip
