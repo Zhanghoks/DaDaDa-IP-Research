@@ -73,12 +73,17 @@ def compare_portable(reference):
                 continue
             missing_a, missing_b = a.eq(""), b.eq("")
             if not missing_a.equals(missing_b):
-                raise RuntimeError(f"Missingness mismatch: {name}.{col}")
+                positions=np.flatnonzero((missing_a!=missing_b).to_numpy())[:5]
+                identifiers=actual.iloc[positions][[key for key in ("model","term","id") if key in actual.columns]].to_dict("records")
+                raise RuntimeError(f"Missingness mismatch: {name}.{col}, rows {identifiers}")
             a_num = pd.to_numeric(a[~missing_a], errors="coerce")
             b_num = pd.to_numeric(b[~missing_b], errors="coerce")
             if a_num.isna().any() or b_num.isna().any():
                 raise RuntimeError(f"Value mismatch: {name}.{col}")
             if not np.allclose(a_num, b_num, rtol=1e-6, atol=1e-8, equal_nan=True):
                 error = float(np.max(np.abs(a_num - b_num)))
-                raise RuntimeError(f"Numerical portability mismatch: {name}.{col}, max abs diff {error:g}")
+                difference=~np.isclose(a_num,b_num,rtol=1e-6,atol=1e-8,equal_nan=True)
+                sample=a_num.index[difference][:3]
+                details=[(str(i),float(a_num.loc[i]),float(b_num.loc[i])) for i in sample]
+                raise RuntimeError(f"Numerical portability mismatch: {name}.{col}, max abs diff {error:g}, first differences {details}")
     print("Portable comparison passed for all stable results")

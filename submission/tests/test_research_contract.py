@@ -88,3 +88,16 @@ def test_identical_api_listing_is_audited_once():
     assert screen.loc["beijing27","filter"] == "重复挂牌"
     assert screen.loc["beijing27","duplicate_of"] == "beijing26"
     assert {"beijing24","beijing26"}.issubset(set(table("api").id))
+
+
+def test_numerically_degenerate_fixed_effect_variance_is_reported():
+    coefficients = table("coefficients")
+    degenerate = coefficients[coefficients.inference_status == "variance_degenerate"]
+    assert len(degenerate) > 0
+    assert degenerate.se.isna().all()
+    assert degenerate.p.isna().all()
+    main_terms = {"H1share": "share", "H2": "same", "H3": "trial", "H4": "RawRecord"}
+    for model, term in main_terms.items():
+        main = coefficients[(coefficients.model == model) & (coefficients.term == term)]
+        assert main.inference_status.eq("estimated").all()
+        assert main.se.notna().all()

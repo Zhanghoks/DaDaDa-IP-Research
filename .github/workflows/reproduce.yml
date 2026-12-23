@@ -35,3 +35,13 @@ jobs:
         run: python submission/run.py --reference-dir "$RUNNER_TEMP/reference-results"
       - name: Verify sample and validation contracts
         run: python -m pytest -q submission/tests
+      - name: Preserve diagnostic results on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-reproduction-diagnostics
+          path: |
+            submission/empirical/results/models/
+            submission/empirical/results/diagnostics/
+            submission/empirical/results/values.json
+            submission/manuscript/build/main.log

@@ -12,4 +12,4 @@
 
 {{rightsTable}}
 
-完整系数含截距、类别和供应商虚拟项，逐项见随文电子附表 coefficients.csv。其 formula、weights、SE 列保留公式、权重和方差方法。Poisson 中 platformP 和 noMask 的条件数分别为 {{cond}} 和 {{cond2}}，系数及机械计算的检验量仅供数值诊断。高杠杆敏感性按逐条删除报告范围，所有单次结果见 loo.csv。bootstrap.csv 与 bootstrap_median.csv 列出满秩重抽的全参数向量。中位数重抽以最小绝对偏差线性规划求解，遇到多个最优解时可与迭代求解有差异。
+完整系数含截距、类别和供应商虚拟项，逐项见随文电子附表 coefficients.csv。其 formula、weights、SE 列保留公式、权重和方差方法。聚类线性估计的协方差由供应商汇总加权得分和影响函数的交叉乘积计算，沿用有限样本修正。对数值极小的退化标准误，不报告相应推断量；inference_status 保留该诊断。固定效应辅助参数的数值退化与主要解释变量的可估计性分别检查。Poisson 中 platformP 和 noMask 的条件数分别为 {{cond}} 和 {{cond2}}，系数及机械计算的检验量仅供数值诊断。高杠杆敏感性按逐条删除报告范围，所有单次结果见 loo.csv。bootstrap.csv 与 bootstrap_median.csv 列出满秩重抽的全参数向量。中位数重抽以最小绝对偏差线性规划求解，遇到多个最优解时可与迭代求解有差异。

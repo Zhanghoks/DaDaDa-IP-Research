@@ -24,11 +24,29 @@ def fit(name,z,form,typ='linear',w=None,cl=True):
  elif typ=='Q50':m=sf.quantreg(form,z).fit(q=.5,max_iter=10000);r2=m.prsquared
  else:m=sf.wls(form,z,weights=weights).fit(**opts);r2=m.rsquared
  if typ!='Poisson':
-  se=m.bse;p=m.pvalues;cov=m.cov_params().values;crit=st.t.ppf(.975,z.provider.nunique()-1) if cl else st.norm.ppf(.975)
+  crit=st.t.ppf(.975,z.provider.nunique()-1) if cl else st.norm.ppf(.975)
+  if cl:
+   # Form the cluster sandwich as a Gram matrix of cluster influences.
+   # This avoids cancellation producing negative diagonal entries for
+   # singleton/fixed-effect nuisance coefficients on some BLAS builds.
+   X=m.model.exog
+   weighted_scores=X*(np.asarray(weights)*m.resid.to_numpy())[:,None]
+   cluster_scores=pd.DataFrame(weighted_scores).groupby(z.provider).sum().to_numpy()
+   influence=cluster_scores@np.asarray(m.normalized_cov_params)
+   g=len(cluster_scores);n,k=X.shape
+   correction=g/(g-1)*(n-1)/(n-k)
+   cov=(influence.T@influence)*correction
+   se=np.sqrt(np.diag(cov))
+   # A near-zero sandwich variance cannot justify a valid t statistic.
+   se=np.where(se<1e-10,np.nan,se)
+   p=2*st.t.sf(abs(m.params.to_numpy()/se),g-1)
+  else:
+   se=m.bse;p=m.pvalues;cov=m.cov_params().values
  X=m.model.exog
  assert len(z)==len(X) and np.linalg.matrix_rank(X)==X.shape[1],(name,X.shape,np.linalg.matrix_rank(X))
  for t,b,s,v in zip(m.params.index,m.params,se,p):
-  rows.append([name,t,b,s,v,b-crit*s,b+crit*s,len(z),z.provider.nunique(),z.provider.isna().sum(),r2,form,typ,w,'provider' if cl else {'Q50':'kernel','Huber':'H1'}.get(typ,'HC3')])
+  status='estimated' if np.isfinite(s) and s>0 and np.isfinite(v) else 'variance_degenerate'
+  rows.append([name,t,b,s,v,b-crit*s,b+crit*s,len(z),z.provider.nunique(),z.provider.isna().sum(),r2,form,typ,w,'provider' if cl else {'Q50':'kernel','Huber':'H1'}.get(typ,'HC3'),status])
  return m,cov
 hpool=x.query('free==0 and other>0');h=hpool[hpool.trial.notna()];j=x[x.h3]
 for v in ['share','otherAny']:fit('H1'+v,h,'trial~'+v+'+scale+C(market)+C(category)')
@@ -90,7 +108,7 @@ for _ in range(999):
  i=rng.integers(len(a),size=len(a));b,_,rank,_=np.linalg.lstsq(X[i],y[i],rcond=None)
  if rank==X.shape[1]:bs.append(b)
 save(pd.DataFrame(bs,columns=m.params.index),'bootstrap')
-out=pd.DataFrame(rows,columns=['model','term','b','se','p','lo','hi','N','providers','missing_provider','fit','formula','type','weights','SE'])
+out=pd.DataFrame(rows,columns=['model','term','b','se','p','lo','hi','N','providers','missing_provider','fit','formula','type','weights','SE','inference_status'])
 save(out,'coefficients')
 print(out[out.term.isin(['share','trial','otherAny','same','same:dist','same:alt','RawRecord','Reason','Score','Interval','BinaryResult'])][['model','term','b','se','p','N','providers','fit']].round(4).to_string(index=False))
 print(diag,len(bs),a.hat.max(),a.overlap.sum())
