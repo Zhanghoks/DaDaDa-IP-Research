@@ -12,4 +12,4 @@
 
 ## H.2　估计结果的阅读顺序
 
-主结果按 model 和 term 联合检索。H1share 对应 share，H2 对应 same，H3 对应 trial，H4 对应 RawRecord。系数文件的 lo 和 hi 是按相应方差方法计算的双侧区间。对价格比和计数比，应同时对点估计和两个端点取指数。样本比例与描述性均值按原始观测计算，回归中的族权重不回填到分布表。结果清单及摘要值可分别由 empirical/results.sha256 和 empirical/results/values.json 核查。
+主结果按 model 和 term 联合检索。H1share 对应 share，H2 对应 same，H3 对应 trial，H4 对应 RawRecord。系数文件的 lo 和 hi 是按相应方差方法计算的双侧区间。对价格比和计数比，应同时对点估计和两个端点取指数。样本比例与描述性均值按原始观测计算，回归中的族权重不回填到分布表。结果清单及摘要值可分别由 empirical/results.sha256 和 empirical/results/values.json 核查。验收默认对比已保存摘要，更新正式基线是独立显式操作。公开仓库的干净检出验收比较独立保存的结果，并说明病态规格与跨平台数值容差。

@@ -64,7 +64,7 @@ for i,bl in enumerate(blocks):
   nc=len(rows[0]);tb=d.add_table(rows=len(rows),cols=nc);tb.autofit=False
   weights={3:[29,36,35],4:[14,45,17,24],5:[24,19,19,19,19],6:[25,15,15,15,15,15],7:[23,16,14,12,12,11,12],8:[20,12,12,12,11,10,11,12]}[nc]
   if title.startswith('表 E2'):weights=[21,10,12,12,11,9,15,10]
-  if title.startswith('表 D'):weights=[15,15,25,30,15]
+  if title.startswith('表 D') and nc==5:weights=[15,15,25,30,15]
   if title.startswith('表 G'):weights=[21,43,36]
   if title.startswith('表 E1'):weights=[32,39,29]
   for col,w in zip(tb.columns,weights):col.width=Cm(16.3*w/100)

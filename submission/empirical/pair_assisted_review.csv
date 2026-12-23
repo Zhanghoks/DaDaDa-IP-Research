@@ -1,0 +1,31 @@
+fid,pid,stratum,assisted_state,assisted_reason,checked_fields
+databricks1304,datarade2639,A,supports_rule,同一供方目录标题保留国别与业务数，试用词明确，规则一致,title
+aws2439,aws4678,A,supports_rule,同一目录产品 US Lineups，试用词明确，规则一致,title
+databricks1839,datarade2890,A,supports_rule,同一加拿大 POI 核心标题及试用标识，规则一致,title
+databricks1437,datarade2910,A,supports_rule,同一沙特 POI 核心标题及试用标识，规则一致,title
+databricks1662,datarade2431,A,supports_rule,同一法律名单主题及全球范围，试用标识明确，规则一致,title
+snowflake1952,databricks245,B,pending,同名但试用与商业关系缺明示证据，待定,title
+snowflake315,databricks241,B,pending,同名但试用与商业关系缺明示证据，待定,title
+aws593,databricks1673,B,pending,同名但试用与商业关系缺明示证据，待定,title
+snowflake1505,snowflake1513,B,pending,同名但试用与商业关系缺明示证据，待定,title
+snowflake1972,databricks193,B,pending,同名但试用与商业关系缺明示证据，待定,title
+databricks643,datarade1420,C,pending,Consumer Marketing 与 Third-Party Audience 范围关系不明,title
+databricks1492,datarade1840,C,conflict,Address 与 Email Enrichment 输出对象不同,title
+databricks1525,datarade1822,C,pending,标题省略和功能描述差别需正文复核,title
+databricks1510,datarade511,C,pending,标题截断与更新周期描述差异需进一步核对,title
+aws437,aws3870,C,conflict,50% 和 100%+ 增长筛选口径冲突,title
+databricks651,datarade2672,U,conflict,日本与罗马尼亚范围冲突,title
+aws1088,aws3376,U,conflict,Home Goods 与 Pharmaceutical 主题冲突,title
+aws891,aws3046,U,conflict,2024年2月与2022年8月时段不一致,title
+databricks1509,datarade2865,U,conflict,立陶宛与菲律宾地域冲突,title
+databricks1587,datarade2852,U,conflict,挪威与斯洛伐克地域冲突,title
+databricks1302,datarade857,not_recalled,pending,Biodiversity 与 CSRD 数据范围差异明显,title
+databricks1107,snowflake97,not_recalled,conflict,位置数据与隐私技术产品对象不同,title
+snowflake2042,datarade4342,not_recalled,pending,Transcripts 与综合新闻事件数据集关系不明,title
+aws157,datarade4351,not_recalled,pending,回测产品与合成交易数据范围差别需进一步核对,title
+snowflake374,datarade1240,not_recalled,conflict,电商产品与招聘岗位对象冲突,title
+databricks1301,datarade191,A,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity
+snowflake2208,aws4633,A,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity
+aws2333,aws4777,A,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity
+aws2335,aws4736,A,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity
+aws2429,aws4797,A,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity

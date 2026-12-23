@@ -1,53 +1,59 @@
-import pandas as pd,numpy as np,re
-from pathlib import Path
-from paths import DATASET, result_file
-# Product-specific coding against one-based raw CSV record numbers, excluding header.
-codes={}
-def add(task,flags,b='',z=''):
- for m,ids in zip(['beijing','zhejiang'],[b,z]):
-  for n in ids.split():
-   assert m+n not in codes
-   codes[m+n]=(task,flags)
-add('手机核验','B','8 22 28 29 33 84 91 92','1 817')
-add('手机核验','BR','20 21 31','69 97')
-add('在网风险','I','7 23 90')
-add('在网风险','K','30 63 105')
-add('银行卡核验','B','64 65 119 120 123','823')
-add('银行卡核验','BR','49 121 122')
-add('身份核验','B','118 168','4')
-add('企业身份','B','2 106 112')
-add('企业身份','BR','111','89')
-add('企业身份','K','161')
-add('企业身份','D','3 143 145 174 185','70 819')
-add('企业信用','S','','42 65')
-add('企业信用','SK','','29')
-add('企业信用','D','93 94 101 115 116 117 125 126 127','33')
-add('涉诉执行','D','95 96 97 98 107 108 109 113 114 128 129 140','101 107 820')
-add('担保融资','D','99 100 103 104 141')
-add('个人信贷','S','181 182 183 184','2 5 6 8 10 28 32 56 60 66 68 79 84 86 88 90 99')
-add('个人信贷','SK','167 186')
-add('个人信贷','DK','','303')
-add('反欺诈','S','89 178','9 15 38 71 76 95')
-add('反欺诈','SK','177')
-add('反欺诈','K','179')
-rows=[]
-for market in ['beijing','zhejiang']:
- a=pd.read_csv(DATASET / 'DaDaDa/data/raw_data' / (market+'.csv')).fillna('')
- for n,r in enumerate(a.to_dict('records'),1):
-  i=market+str(n);isapi=r.get('type',r.get('data_type')) in ['API数据','API']
-  m=re.fullmatch(r'(\d+(?:\.\d+)?)元/次',r['price'].strip())
-  task,flags=codes.get(i,('',''))
-  reason='非API' if not isapi else '非正元次或缺价' if not m or float(m[1])<=0 else '任务或输出证据未纳入' if not flags else '入样'
-  e=r['description']+' '+r['detail'] if market=='beijing' else r['api_info'].split('返回参数说明')[-1]
-  if '响应参数' in e:e=e.split('响应参数')[-1]
-  rows.append(dict(id=i,market=market,title=r['title'],provider=r.get('company_name',''),price0=r['price'],Price=float(m[1]) if m else np.nan,filter=reason,task=task,flags=flags,evidence=re.sub(r'\s+',' ',e)[:350] if flags else ''))
-s=pd.DataFrame(rows);s.to_csv(result_file('api_screen'),index=False)
-a=s[s['filter']=='入样'].copy()
-print(set(codes)-set(a.id));print(s.groupby(['market','filter']).size())
-for k,v in zip('BRSIDK',['BinaryResult','Reason','Score','Interval','RawRecord','Class']):a[v]=a['flags'].str.contains(k).astype(int)
-a['G']=a['flags'].map(dict(B='G1',BR='G2',I='G3',K='G3',S='G4',D='G5',SK='GM',DK='GM'))
-a['lnP']=np.log(a.Price)
-print(a.groupby(['market','G']).Price.agg(['size','mean','median','max']))
-print(pd.crosstab(a.task,a.G))
-print(a.nlargest(4,'Price')[['title','Price']])
-a.to_csv(result_file('api'),index=False)
+"""Audit every eligible financial API using the frozen source-linked review ledger."""
+import hashlib
+import re
+
+import numpy as np
+import pandas as pd
+
+from paths import DATASET, EMPIRICAL, result_file
+
+review = pd.read_csv(EMPIRICAL / "api_adjudication.csv", keep_default_na=False).set_index("id")
+assert review.index.is_unique
+seen = set()
+rows = []
+for market in ["beijing", "zhejiang"]:
+    raw = pd.read_csv(DATASET / "DaDaDa/data/raw_data" / (market + ".csv")).fillna("")
+    for number, record in enumerate(raw.to_dict("records"), 1):
+        listing_id = market + str(number)
+        is_api = record.get("type", record.get("data_type")) in ["API数据", "API"]
+        match = re.fullmatch(r"(\d+(?:\.\d+)?)元/次", record["price"].strip())
+        price = float(match[1]) if match else np.nan
+        task = flags = locator = evidence_digest = review_source = ""
+        if not is_api:
+            decision, reason = "非API", "原始商品类型未明确为 API"
+        elif not match or price <= 0:
+            decision, reason = "非正元次或缺价", "未见完整的正价元/次原始表达"
+        else:
+            # Review is based on the immutable original description and response
+            # documentation. Price is joined only after task/output adjudication.
+            adjudication = review.loc[listing_id]
+            fields = adjudication.evidence_locator.split("+")
+            source = "\n".join(str(record[field]) for field in fields)
+            assert adjudication.title == record["title"]
+            assert hashlib.sha256(source.encode()).hexdigest() == adjudication.evidence_sha256
+            seen.add(listing_id)
+            task, flags = adjudication["task"], adjudication["flags"]
+            decision, reason = adjudication.decision, adjudication.reason
+            locator = f"{listing_id}:{adjudication.evidence_locator}"
+            evidence_digest = adjudication.evidence_sha256
+            review_source = adjudication.review_source
+        rows.append(dict(
+            id=listing_id, market=market, title=record["title"],
+            provider=record.get("company_name", ""), price0=record["price"], Price=price,
+            filter=decision, task=task, flags=flags, evidence=reason,
+            evidence_locator=locator, evidence_sha256=evidence_digest,
+            review_source=review_source,
+        ))
+assert seen == set(review.index), "Review ledger must cover every eligible candidate"
+screen = pd.DataFrame(rows)
+screen.to_csv(result_file("api_screen"), index=False)
+sample = screen[screen["filter"] == "入样"].copy()
+for key, feature in zip("BRSIDK", ["BinaryResult", "Reason", "Score", "Interval", "RawRecord", "Class"]):
+    sample[feature] = sample["flags"].str.contains(key).astype(int)
+groups = dict(B="G1", BR="G2", I="G3", K="G3", S="G4", D="G5", SK="GM", DK="GM")
+sample["G"] = sample["flags"].map(groups)
+assert sample.G.notna().all() and sample.task.ne("").all()
+sample["lnP"] = np.log(sample.Price)
+sample.to_csv(result_file("api"), index=False)
+print(screen.groupby(["market", "filter"]).size())
+print(pd.crosstab(sample.task, sample.G))

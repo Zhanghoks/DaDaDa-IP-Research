@@ -21,8 +21,8 @@ def verify_design():
             raise RuntimeError(f"Analysis input changed: {name}. Review the frozen design before updating its digest.")
 
 
-def run_script(name):
-    subprocess.run([sys.executable, str(SCRIPTS / f"{name}.py")], cwd=ROOT, check=True)
+def run_script(name, *arguments):
+    subprocess.run([sys.executable, str(SCRIPTS / f"{name}.py"), *arguments], cwd=ROOT, check=True)
 
 
 def build_pdf():
@@ -45,6 +45,9 @@ def main():
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--analysis-only", action="store_true", help="Rebuild the empirical notebook, CSVs, figures and Markdown.")
     modes.add_argument("--render-only", action="store_true", help="Regenerate the manuscript from existing empirical results.")
+    validation=parser.add_mutually_exclusive_group()
+    validation.add_argument("--refresh-baseline",action="store_true",help="Explicitly record a reviewed new baseline after successful validation.")
+    validation.add_argument("--reference-dir",type=Path,help="Compare results with an independent reference directory using numerical tolerances.")
     args = parser.parse_args()
     if not args.render_only:
         verify_design()
@@ -54,7 +57,12 @@ def main():
         run_script("render_latex")
         run_script("render_docx")
         build_pdf()
-        run_script("validate")
+        validation_args = []
+        if args.refresh_baseline:
+            validation_args.append("--refresh-baseline")
+        elif args.reference_dir:
+            validation_args.extend(["--reference-dir", str(args.reference_dir.resolve())])
+        run_script("validate", *validation_args)
 
 
 if __name__ == "__main__":

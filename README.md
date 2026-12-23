@@ -22,3 +22,7 @@ GitHub 仓库包含固定版本的 DaDaDa submodule。克隆时使用 `git clone
 ## 历史材料
 
 固定数据仍保存在 `data/source/DaDaDa/`。本地旧研究管线与文稿归档于 `archive/20261222_revision/`，上一版 Word 渲染的完整交付 ZIP 保存在 `archive/20261223_word_delivery/`。当前 Makefile 使用最新管线。
+
+## 实证审计修订
+
+[研究修订规格](.scratch/empirical-validity-revision/spec.md) · [审计与验收报告](submission/research/验收.md) · [第三方数据许可](submission/research/licenses/README.md)。验收入口读取固定结果摘要，CI 使用独立提交快照对比重跑结果。

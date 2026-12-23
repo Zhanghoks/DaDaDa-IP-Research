@@ -15,7 +15,7 @@ RESULTS = EMPIRICAL / "results"
 
 RESULT_GROUPS = {
     "audit": (
-        "hash", "lineage", "audit", "audit_counts", "api_screen", "mismatch", "evidence"
+        "hash", "lineage", "audit", "audit_counts", "api_screen", "mismatch", "evidence", "pair_qc", "rights"
     ),
     "samples": (
         "candidates", "pairs", "international", "api", "interaction_sample"

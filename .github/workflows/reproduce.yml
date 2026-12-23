@@ -1,0 +1,37 @@
+name: Reproduce DaDaDa study
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: submission/empirical/requirements.txt
+      - name: Install scientific and rendering dependencies
+        run: |
+          python -m pip install -r submission/empirical/requirements.txt
+          sudo apt-get update
+          sudo apt-get install -y texlive-xetex texlive-lang-chinese texlive-latex-extra latexmk fonts-noto-cjk pandoc
+      - name: Verify committed baseline before rebuilding
+        run: |
+          python submission/empirical/scripts/validate.py --check-digests
+          cp -R submission/empirical/results "$RUNNER_TEMP/reference-results"
+      - name: Rebuild and compare against preserved baseline
+        run: python submission/run.py --reference-dir "$RUNNER_TEMP/reference-results"
+      - name: Verify sample and validation contracts
+        run: python -m pytest -q submission/tests

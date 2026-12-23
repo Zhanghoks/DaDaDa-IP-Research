@@ -1,6 +1,7 @@
 """Generate a compilable, native LaTeX manuscript from the resolved Markdown."""
 
 import re
+import sys
 from paths import MANUSCRIPT
 
 # Escape ordinary prose, then restore the Markdown inline markup intentionally
@@ -39,7 +40,7 @@ def inline(text):
 def table_widths(title, count):
     if title.startswith("表 E2"):
         return [21, 10, 12, 12, 11, 9, 15, 10]
-    if title.startswith("表 D"):
+    if title.startswith("表 D") and count == 5:
         return [15, 15, 25, 30, 15]
     if title.startswith("表 G"):
         return [21, 43, 36]
@@ -118,8 +119,6 @@ def render():
         if block.startswith("# "):
             heading = block[2:]
             references = heading == "参考文献"
-            if heading.startswith("附录 A"):
-                output.append(r"\clearpage")
             output.extend([
                 r"\Needspace{6\baselineskip}",
                 r"\section*{" + inline(heading) + "}",
@@ -156,7 +155,11 @@ def render():
             output.append(inline(block) + "\n")
         i += 1
     output.append(r"\end{document}")
-    (MANUSCRIPT / "main.tex").write_text("\n\n".join(output) + "\n")
+    rendered="\n\n".join(output)+"\n"
+    if "--check" in sys.argv:
+        assert (MANUSCRIPT/"main.tex").read_text()==rendered,"LaTeX source mismatch"
+    else:
+        (MANUSCRIPT/"main.tex").write_text(rendered)
 
 
 if __name__ == "__main__":

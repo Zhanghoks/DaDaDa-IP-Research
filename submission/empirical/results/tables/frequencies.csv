@@ -16,55 +16,55 @@ commercial,category,Public Sector Data,127
 commercial,category,Automotive Data,81
 commercial,category,Other,39
 commercial,category,Manufacturing Data,11
-H3,market,aws,1592
-H3,market,datarade,1546
-H3,market,snowflake,184
-H3,price_mode,subscription,2682
-H3,price_mode,one-off,640
-H3,category,"Retail, Location & Marketing Data",1628
-H3,category,Financial Services Data,738
-H3,category,Media & Entertainment Data,331
-H3,category,Telecommunications Data,174
-H3,category,Resources Data,134
-H3,category,Healthcare & Life Sciences Data,93
-H3,category,Public Sector Data,89
-H3,category,Environmental Data,84
-H3,category,Automotive Data,29
+H3,market,aws,1447
+H3,market,datarade,916
+H3,market,snowflake,148
+H3,price_mode,subscription,1933
+H3,price_mode,one-off,578
+H3,category,"Retail, Location & Marketing Data",1221
+H3,category,Financial Services Data,585
+H3,category,Media & Entertainment Data,242
+H3,category,Telecommunications Data,95
+H3,category,Resources Data,94
+H3,category,Public Sector Data,82
+H3,category,Healthcare & Life Sciences Data,80
+H3,category,Environmental Data,72
+H3,category,Automotive Data,23
 H3,category,Manufacturing Data,11
-H3,category,Other,11
-pairs,fmarket,databricks,480
-pairs,fmarket,aws,173
-pairs,fmarket,snowflake,14
-pairs,pmarket,datarade,464
-pairs,pmarket,aws,177
+H3,category,Other,6
+pairs,fmarket,databricks,479
+pairs,fmarket,aws,170
+pairs,fmarket,snowflake,13
+pairs,pmarket,datarade,463
+pairs,pmarket,aws,173
 pairs,pmarket,databricks,18
 pairs,pmarket,snowflake,8
-api,market,beijing,73
-api,market,zhejiang,40
-api,G,G5,37
-api,G,G4,31
-api,G,G1,22
-api,G,G2,10
+api,market,beijing,123
+api,market,zhejiang,54
+api,G,G5,86
+api,G,G4,33
+api,G,G1,31
+api,G,G2,11
 api,G,G3,8
-api,G,GM,5
-api,task,个人信贷,24
-api,task,手机核验,15
-api,task,涉诉执行,15
-api,task,企业身份,13
-api,task,企业信用,13
-api,task,反欺诈,10
+api,G,GM,8
+api,task,企业信用,28
+api,task,企业身份,26
+api,task,担保融资,26
+api,task,个人信贷,26
+api,task,手机核验,19
+api,task,涉诉执行,19
+api,task,在网风险,10
 api,task,银行卡核验,9
-api,task,在网风险,6
-api,task,担保融资,5
-api,task,身份核验,3
-api,flags,D,37
-api,flags,S,31
-api,flags,B,22
-api,flags,BR,10
-api,flags,K,5
-api,flags,SK,4
-api,flags,I,3
-api,flags,DK,1
+api,task,反欺诈,9
+api,task,身份核验,5
+api,flags,D,86
+api,flags,S,33
+api,flags,B,31
+api,flags,BR,11
+api,flags,SK,5
+api,flags,I,4
+api,flags,K,4
+api,flags,DK,3
 international,market,datarade,4396
 international,market,aws,3690
 international,market,snowflake,2585

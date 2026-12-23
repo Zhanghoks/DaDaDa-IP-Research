@@ -17,8 +17,8 @@ def stage(src):
 assert (EMPIRICAL/'design.md').exists()
 display(Markdown((EMPIRICAL/'design.md').read_text()))""")]
 for filename,title,note,display in [
-('prepare','01　原始文件、收费审计与版本构造','核验提交和每个文件的字节，按原始行号保留去向。仅A级进入估计。描述命中单独保存上下文，规则表不能替代人工金标准。',"""display(pd.crosstab(read('audit').market,read('audit').status),pd.crosstab(read('pairs').fmarket,read('pairs').pmarket),read('pairs').groupby('same')[['fcount6','pcount6','fexplicit']].mean())"""),
-('api','02　风控接口样本','记录号从一开始。先识别类型与计费单位，再应用固定任务及输出代码。返回说明只证明公开承诺。',"""display(pd.crosstab(read('api_screen').market,read('api_screen')['filter']),pd.crosstab(read('api').task,read('api').G))"""),
+('prepare','01　原始文件、收费审计与版本构造','核验提交和每个文件的字节，按原始行号保留去向。规则确认进入配对估计；待定从主价格/概率规格分离。描述编码和八类许可分别保存来源定位。',"""display(pd.crosstab(read('audit').market,read('audit').status),read('international').trial_state.value_counts(),pd.crosstab(read('pairs').fmarket,read('pairs').pmarket),read('pairs').groupby('same')[['fcount6','pcount6','fexplicit','exclusive6']].mean(),read('rights').drop_duplicates(['id','right']).groupby(['right','state']).size().unstack(fill_value=0))"""),
+('api','02　风控接口样本','记录号从一开始。先识别类型与计费单位；逐项复核表与原始文本摘要绑定，输出编码基于目录承诺。',"""display(pd.crosstab(read('api_screen').market,read('api_screen')['filter']),pd.crosstab(read('api').task,read('api').G))"""),
 ('model','03　估计、聚类方差与共同支持','H1 至 H4 分别针对商业挂牌、配对、美元正价及人民币按次样本。重点检查不稳定的 Poisson 规格，不据此作推断。',"""d=read('coefficients')
 display(d[d.term.isin(['trial','share','RawRecord','same:dist','same:alt','same'])],read('poisson'),read('margins'))"""),
 ('supplement','04　重抽与反例','中位数重抽按绝对损失求解。近似案例不计入严格配对。',"""display(read('bootstrap').RawRecord.quantile([.025,.975]),read('bootstrap_median').RawRecord.quantile([.025,.975]),read('near'),read('descriptives'),read('mismatch'))"""),
@@ -34,6 +34,8 @@ assert (a.Price>0).all() and a.G.notna().all()
 assert len(a)==d.loc[d.model=='H4','N'].iloc[0]
 assert len(q)==d.loc[d.model=='H2','N'].iloc[0]
 assert not read('near').strict.any()
+assert x.loc[x.h3,'fee_component_count'].eq(1).all()
+assert x.loc[x.trial_state=='pending','trial'].isna().all()
 print('样本、权重、结果与配对边界核对通过。')""")]
 book=nb.v4.new_notebook(cells=cells,metadata={'kernelspec':{'name':'python3','display_name':'Python 3','language':'python'}})
 with tempfile.TemporaryDirectory() as tmp:

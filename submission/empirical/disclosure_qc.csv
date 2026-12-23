@@ -1,0 +1,16 @@
+id,code,expected_phrase_disposition,review_note
+datarade496,AUTHENTICITY,included_statement,明确源端匿名化但适用普通产品语境
+snowflake1438,AUTHENTICITY,optional_processing,可匿名处理的能力不等同于已经处理
+aws1269,AUTHENTICITY,included_statement,明确数据匿名化或聚合
+aws3643,FRESHNESS,included_statement,历史资料不再更新但另有月度新增
+aws1195,FRESHNESS,included_statement,样本不随以后修订更新
+aws432,FRESHNESS,included_statement,明确静态数据集
+aws1763,GEOGRAPHIC,access_eligibility,美国居民资格是访问条件不是数据地域范围
+aws763,GEOGRAPHIC,included_statement,样本来源的地域明确
+databricks24,GRANULARITY,included_statement,明确免费公司数据集的字段缩减
+datarade2135,TEMPORAL,included_statement,不同商品历史覆盖年份
+aws63,TEMPORAL,included_statement,历史费率可得时间有限
+aws1253,TEMPORAL,cross_sentence,前句受访者描述与后句年份变化不构成同一限制
+datarade274,VOLUME,included_statement,明确代表性100条样本
+snowflake23,VOLUME,included_statement,明确1000条记录样本
+snowflake718,VOLUME,included_statement,明确100行样本

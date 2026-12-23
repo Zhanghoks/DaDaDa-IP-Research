@@ -16,3 +16,4 @@ reproduce:
 
 test:
 	$(PYTHON) submission/empirical/scripts/validate.py
+	$(PYTHON) -m pytest -q submission/tests

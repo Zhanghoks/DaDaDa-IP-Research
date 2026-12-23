@@ -1,0 +1,981 @@
+fid,pid,provider,level,st,sx,assisted_state,assisted_reason,checked_fields,review_status
+aws2439,aws4678,red bee media,A,0.8598842188410653,0.9593885725709912,supports_rule,同一目录产品 US Lineups，试用词明确，规则一致,title,awaiting_independent_review
+databricks1748,datarade2630,techsalerator,A,0.9653052422957584,0.9659392325587763,,,,awaiting_independent_review
+databricks733,datarade2859,techsalerator,A,0.9264716339498682,0.9740309770172546,,,,awaiting_independent_review
+databricks1176,datarade1610,salutary data,A,0.9761892434652529,0.9016982358787874,,,,awaiting_independent_review
+aws1136,aws3391,likefolio,A,0.9311735117541461,0.9348672298901648,,,,awaiting_independent_review
+databricks18,datarade483,wrapped.io,A,0.95289459975711,0.9760118080852632,,,,awaiting_independent_review
+databricks1054,datarade2941,techsalerator,A,0.9777643845883491,0.9208178695871935,,,,awaiting_independent_review
+databricks100,datarade1604,salutary data,A,0.9716839880498649,0.9179142074669117,,,,awaiting_independent_review
+aws1115,aws3090,placeiq inc.,A,0.8392453932347488,0.9914922894291037,,,,awaiting_independent_review
+databricks1451,datarade3615,bolddata,A,0.9726606255324813,0.8759442517189328,,,,awaiting_independent_review
+databricks486,datarade3469,bolddata,A,0.9613628389274931,0.929839814249885,,,,awaiting_independent_review
+databricks1415,datarade1281,market inside data,A,0.9531147056535367,0.9614223940994023,,,,awaiting_independent_review
+databricks557,datarade3037,techsalerator,A,0.9786575315664465,0.9019391310976794,,,,awaiting_independent_review
+aws758,aws2992,relevantdata,A,0.5782654730658671,0.7296720750912649,,,,awaiting_independent_review
+databricks1464,datarade3026,techsalerator,A,0.9736891829207935,0.887932645352315,,,,awaiting_independent_review
+databricks1050,datarade1768,bigdbm,A,0.9297293498558131,0.9898200751412579,,,,awaiting_independent_review
+databricks228,datarade1758,bigdbm,A,0.9311731041117431,0.964606480371117,,,,awaiting_independent_review
+databricks677,datarade2632,techsalerator,A,0.9642337909542249,0.9794371546299158,,,,awaiting_independent_review
+databricks1662,datarade2431,grepsr,A,0.9609226421695387,0.9299515018382789,supports_rule,同一法律名单主题及全球范围，试用标识明确，规则一致,title,awaiting_independent_review
+aws759,aws3003,relevantdata,A,0.8745589096079925,0.8396768759905439,,,,awaiting_independent_review
+databricks1876,datarade3807,coresignal,A,0.9635083436124507,0.9722108980253693,,,,awaiting_independent_review
+databricks51,datarade2646,techsalerator,A,0.9632657950191165,0.970101236557997,,,,awaiting_independent_review
+databricks1839,datarade2890,techsalerator,A,0.9199126489625368,0.976682086570689,supports_rule,同一加拿大 POI 核心标题及试用标识，规则一致,title,awaiting_independent_review
+databricks1963,datarade2856,techsalerator,A,0.9296819584956363,0.9802154525747052,,,,awaiting_independent_review
+databricks1431,datarade2936,techsalerator,A,0.9754108254175559,0.9179215287886231,,,,awaiting_independent_review
+aws959,aws3131,likefolio,A,0.9305324894238388,0.9606620046483116,,,,awaiting_independent_review
+databricks426,datarade1573,redmob,A,0.9567398292234971,0.8503759789311671,,,,awaiting_independent_review
+databricks483,datarade1404,infotrie,A,0.9648467164769636,0.973369023346346,,,,awaiting_independent_review
+aws493,aws3846,mnai,A,0.9544332104363553,0.9683694800784859,,,,awaiting_independent_review
+databricks1242,datarade499,biscred,A,0.9638483247515531,0.9418012840848539,,,,awaiting_independent_review
+databricks1304,datarade2639,techsalerator,A,0.9633176497717364,0.9797427426176458,supports_rule,同一供方目录标题保留国别与业务数，试用词明确，规则一致,title,awaiting_independent_review
+databricks1437,datarade2910,techsalerator,A,0.9454967059738981,0.9795433668547784,supports_rule,同一沙特 POI 核心标题及试用标识，规则一致,title,awaiting_independent_review
+databricks680,datarade2924,techsalerator,A,0.9318652117735361,0.9806463748418799,,,,awaiting_independent_review
+databricks1574,datarade2338,datastream group,A,0.9742693793580088,0.9963200418344769,,,,awaiting_independent_review
+databricks1602,datarade4260,datastream group,A,0.9556135638788373,0.9780631450772799,,,,awaiting_independent_review
+databricks449,datarade2346,cbonds,A,0.9611533122917483,0.9677793593031345,,,,awaiting_independent_review
+databricks1742,datarade1744,bigdbm,A,0.956342564210112,0.9382360906546233,,,,awaiting_independent_review
+aws585,aws3575,transunion,A,0.8897352071791805,0.9876172639016957,,,,awaiting_independent_review
+aws1031,aws3382,acxiom,A,0.8939281269459362,0.9913945081464955,,,,awaiting_independent_review
+databricks1500,datarade2574,versium,A,0.9584876942580473,0.9960362185660946,,,,awaiting_independent_review
+databricks1688,datarade2626,techsalerator,A,0.9512499003790628,0.9376396790227011,,,,awaiting_independent_review
+aws914,aws3589,likefolio,A,0.9047986984874351,0.9503867474196328,,,,awaiting_independent_review
+aws1069,aws3271,adstra marketing data,A,0.7350461972256445,0.9958341258105297,,,,awaiting_independent_review
+databricks539,datarade617,factori,A,0.9513172254185065,0.9035132276558991,,,,awaiting_independent_review
+databricks431,datarade2663,techsalerator,A,0.964433394903102,0.9701797741939806,,,,awaiting_independent_review
+aws2304,aws4699,red bee media,A,0.8703945405630517,0.9766099227613741,,,,awaiting_independent_review
+databricks1127,datarade2670,techsalerator,A,0.9552962635234494,0.9525187847454972,,,,awaiting_independent_review
+databricks1869,datarade2111,ctos basis,A,0.9185198380811987,0.9604816938903096,,,,awaiting_independent_review
+databricks315,datarade1764,bigdbm,A,0.9210429309485834,0.960099266860134,,,,awaiting_independent_review
+databricks1463,datarade2996,techsalerator,A,0.987318602111051,0.9461500759123109,,,,awaiting_independent_review
+aws389,aws3824,mnai,A,0.9263036585440978,0.9622172797909995,,,,awaiting_independent_review
+databricks1891,datarade3050,techsalerator,A,0.9756532904227491,0.9160985141688592,,,,awaiting_independent_review
+databricks17,datarade3668,bolddata,A,0.9443123359422883,0.9924090721128306,,,,awaiting_independent_review
+databricks1923,datarade629,ultroneous technologies,A,0.9556400243640256,0.9770788094521249,,,,awaiting_independent_review
+databricks63,datarade3664,bolddata,A,0.9784574203387489,0.9550609799482084,,,,awaiting_independent_review
+databricks1643,datarade3995,unicourt,A,0.9743306734237142,0.9989360170444752,,,,awaiting_independent_review
+aws498,aws4084,mnai,A,0.9213871510941829,0.9621731526128776,,,,awaiting_independent_review
+databricks914,datarade3018,techsalerator,A,0.972965525002257,0.9584459861855181,,,,awaiting_independent_review
+databricks370,datarade3043,techsalerator,A,0.9757939722284318,0.9033982381546192,,,,awaiting_independent_review
+aws88,aws3740,equifax,A,0.6994583913322092,0.6471622306185385,,,,awaiting_independent_review
+databricks1892,datarade2617,techsalerator,A,0.9654777343542769,0.9658341904462376,,,,awaiting_independent_review
+databricks217,datarade1415,datastream group,A,0.9560464011054086,0.9139241260731066,,,,awaiting_independent_review
+aws919,aws3322,acxiom,A,0.9320227229199753,0.9921915906726291,,,,awaiting_independent_review
+databricks1043,datarade2125,techsalerator,A,0.8410090061839322,0.9588899844091796,,,,awaiting_independent_review
+databricks173,datarade2881,techsalerator,A,0.9299626035904115,0.976523120295126,,,,awaiting_independent_review
+databricks718,datarade1551,webautomation,A,0.972467268884,0.9259677812710255,,,,awaiting_independent_review
+aws2254,aws4672,relevantdata,A,0.8128192609083877,0.7976779239174081,,,,awaiting_independent_review
+aws302,aws4178,mnai,A,0.9322561209231485,0.9818510261993172,,,,awaiting_independent_review
+databricks838,datarade1741,bigdbm,A,0.9443200595219815,0.9519904998635809,,,,awaiting_independent_review
+databricks1156,datarade3374,datastream group,A,0.9316762223476942,0.8980376724031744,,,,awaiting_independent_review
+aws1067,aws3157,adstra marketing data,A,0.6795584235020377,0.9964636847435535,,,,awaiting_independent_review
+databricks1480,datarade1743,bigdbm,A,0.9380835083923339,0.9598377929409916,,,,awaiting_independent_review
+aws347,aws4176,mnai,A,0.9137813136059126,0.9823604285713784,,,,awaiting_independent_review
+aws763,aws3033,geolytica,A,0.9364278969120791,0.554465816459928,,,,awaiting_independent_review
+snowflake2069,snowflake2076,andrews wharton inc.,A,0.9215534277140958,0.9916652251438646,,,,awaiting_independent_review
+snowflake2208,aws4633,dodge construction network,A,0.8968277715296946,0.35799203104429156,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity,awaiting_independent_review
+aws2429,aws4797,luminate film & tv,A,0.7538296887534001,0.23277592401780076,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity,awaiting_independent_review
+aws2333,aws4777,luminate film & tv,A,0.7476696105475664,0.0692024830794396,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity,awaiting_independent_review
+databricks1301,datarade191,bolddata,A,0.9562244867316421,0.2772170117614642,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity,awaiting_independent_review
+aws2335,aws4736,luminate film & tv,A,0.7674695834162523,0.3141856565673921,pending,核心标题一致但标题加描述相似度低，尚不能确认实际覆盖与交付差异,title+description similarity,awaiting_independent_review
+snowflake1505,snowflake1513,goldfish ads,B,1.0,0.9384941383475505,pending,同名但试用与商业关系缺明示证据，待定,title,awaiting_independent_review
+snowflake1936,databricks1178,deutsche boerse - market data and services,B,0.9999999999999999,0.8973154212540635,,,,awaiting_independent_review
+snowflake299,databricks2,corelogic,B,1.0,0.928332988795338,,,,awaiting_independent_review
+snowflake312,databricks632,corelogic,B,1.0,0.7057264673399549,,,,awaiting_independent_review
+snowflake1952,databricks245,s&p global commodity insights,B,0.9999999999999998,0.9462338130930724,pending,同名但试用与商业关系缺明示证据，待定,title,awaiting_independent_review
+snowflake1506,snowflake1516,goldfish ads,B,1.0,0.944570424563505,,,,awaiting_independent_review
+aws83,datarade3169,people data labs,B,0.6974985383074462,0.12146787915099504,,,,awaiting_independent_review
+snowflake1964,databricks1623,s&p global commodity insights,B,0.9999999999999999,0.9785604792495688,,,,awaiting_independent_review
+aws382,databricks312,s&p global commodity insights,B,1.0,0.844444571901202,,,,awaiting_independent_review
+snowflake306,databricks1032,corelogic,B,1.0,0.45861805085629065,,,,awaiting_independent_review
+aws593,databricks1673,s&p global commodity insights,B,1.0000000000000002,0.9451366688786085,pending,同名但试用与商业关系缺明示证据，待定,title,awaiting_independent_review
+snowflake307,databricks1308,corelogic,B,0.9999999999999997,0.908399620698113,,,,awaiting_independent_review
+snowflake176,databricks1966,iqvia,B,1.0,0.9761374144777527,,,,awaiting_independent_review
+snowflake1294,aws3599,carto,B,0.9999999999999999,0.8594979509356557,,,,awaiting_independent_review
+snowflake1950,databricks1749,s&p global commodity insights,B,0.9999999999999999,0.968718432422535,,,,awaiting_independent_review
+snowflake1974,databricks248,s&p global commodity insights,B,1.0,0.8216634024245243,,,,awaiting_independent_review
+snowflake317,databricks890,corelogic,B,1.0,0.7423086961988352,,,,awaiting_independent_review
+aws359,databricks660,s&p global commodity insights,B,1.0,0.8150556621902131,,,,awaiting_independent_review
+snowflake92,databricks1825,vertical knowledge,B,0.9999999999999999,0.8245006851238924,,,,awaiting_independent_review
+aws442,databricks1906,s&p global commodity insights,B,1.0000000000000002,0.7345534021207087,,,,awaiting_independent_review
+snowflake298,databricks455,corelogic,B,1.0,0.7801386348348468,,,,awaiting_independent_review
+snowflake290,databricks1983,corelogic,B,1.0,0.6431675906583212,,,,awaiting_independent_review
+snowflake1722,databricks1538,spatial risk systems,B,0.9999999999999999,0.8472221741373291,,,,awaiting_independent_review
+snowflake291,databricks1656,corelogic,B,1.0,0.6183366691987839,,,,awaiting_independent_review
+snowflake1965,databricks311,s&p global commodity insights,B,1.0,0.9602155103584179,,,,awaiting_independent_review
+snowflake1941,databricks237,deutsche boerse - market data and services,B,0.9999999999999997,0.9739856869692723,,,,awaiting_independent_review
+snowflake500,databricks165,people data labs,B,1.0,0.4732702739251706,,,,awaiting_independent_review
+aws319,databricks311,s&p global commodity insights,B,1.0,0.9537712051295153,,,,awaiting_independent_review
+snowflake1943,databricks1368,deutsche boerse - market data and services,B,1.0000000000000002,0.9885556215749434,,,,awaiting_independent_review
+snowflake1438,databricks794,analyticsiq,B,1.0,0.14143888778710054,,,,awaiting_independent_review
+snowflake292,databricks1569,corelogic,B,1.0000000000000002,0.6793040949005535,,,,awaiting_independent_review
+snowflake1938,databricks84,deutsche boerse - market data and services,B,1.0,0.9596630621577183,,,,awaiting_independent_review
+snowflake1871,databricks1447,wmba,B,0.9999999999999999,0.8450689769018128,,,,awaiting_independent_review
+snowflake304,databricks1724,corelogic,B,0.9999999999999999,0.7937030456185217,,,,awaiting_independent_review
+snowflake2228,databricks1648,nlpify data technologies,B,0.9999999999999999,0.8923965704511575,,,,awaiting_independent_review
+snowflake1972,databricks193,s&p global commodity insights,B,1.0000000000000002,0.9601641320310255,pending,同名但试用与商业关系缺明示证据，待定,title,awaiting_independent_review
+aws514,databricks432,s&p global commodity insights,B,0.9999999999999999,0.850487721037399,,,,awaiting_independent_review
+snowflake295,databricks1542,corelogic,B,0.9999999999999999,0.8284210717256871,,,,awaiting_independent_review
+aws296,databricks1058,s&p global commodity insights,B,0.9999999999999998,0.8386621968704913,,,,awaiting_independent_review
+snowflake302,databricks570,corelogic,B,1.0,0.8197750688305419,,,,awaiting_independent_review
+snowflake1940,databricks806,deutsche boerse - market data and services,B,0.9999999999999999,0.8811341597493957,,,,awaiting_independent_review
+snowflake177,databricks841,iqvia,B,1.0000000000000004,0.9973401853476712,,,,awaiting_independent_review
+snowflake1949,databricks432,s&p global commodity insights,B,0.9999999999999999,0.9352626916321115,,,,awaiting_independent_review
+snowflake311,databricks1733,corelogic,B,0.9999999999999998,0.662373926628093,,,,awaiting_independent_review
+snowflake465,databricks1867,inmarket,B,0.9999999999999999,0.7698425622934402,,,,awaiting_independent_review
+snowflake88,databricks1141,vertical knowledge,B,0.9999999999999999,0.7804479287308252,,,,awaiting_independent_review
+snowflake289,databricks644,corelogic,B,0.9999999999999999,0.8987661897628546,,,,awaiting_independent_review
+snowflake314,databricks1433,corelogic,B,1.0,0.8222529617896026,,,,awaiting_independent_review
+snowflake2043,databricks1675,linkup,B,1.0,0.41976239717745023,,,,awaiting_independent_review
+snowflake305,databricks960,corelogic,B,1.0,0.7837945667913863,,,,awaiting_independent_review
+snowflake1977,databricks664,s&p global commodity insights,B,0.9999999999999999,0.9867310513657771,,,,awaiting_independent_review
+snowflake308,databricks1185,corelogic,B,1.0000000000000002,0.9615370805531066,,,,awaiting_independent_review
+snowflake1951,databricks660,s&p global commodity insights,B,1.0,0.9225397453182621,,,,awaiting_independent_review
+aws565,databricks248,s&p global commodity insights,B,1.0,0.7948691525876289,,,,awaiting_independent_review
+snowflake1823,aws4179,esg book,B,0.9999999999999999,0.2700035520157983,,,,awaiting_independent_review
+snowflake1298,aws3193,carto,B,0.9999999999999998,0.8920759002893711,,,,awaiting_independent_review
+aws83,aws2924,people data labs,B,0.5606671253623633,0.721660506788585,,,,awaiting_independent_review
+snowflake1089,databricks209,precisely,B,0.9050921674850684,0.5874235292220038,,,,awaiting_independent_review
+snowflake1935,databricks175,deutsche boerse - market data and services,B,1.0,0.9125943451579301,,,,awaiting_independent_review
+aws1184,datarade2241,eco-movement,B,0.9999999999999998,0.8840120884107662,,,,awaiting_independent_review
+snowflake316,databricks368,corelogic,B,1.0000000000000002,0.5218354492625165,,,,awaiting_independent_review
+snowflake296,databricks1635,corelogic,B,1.0,0.7657867761868141,,,,awaiting_independent_review
+snowflake89,databricks514,vertical knowledge,B,0.9999999999999998,0.8679863130422151,,,,awaiting_independent_review
+snowflake315,databricks241,corelogic,B,0.9999999999999999,0.8138597549157413,pending,同名但试用与商业关系缺明示证据，待定,title,awaiting_independent_review
+aws470,databricks1749,s&p global commodity insights,B,0.9999999999999999,0.9041801233506083,,,,awaiting_independent_review
+snowflake287,databricks46,corelogic,B,0.9999999999999999,0.8047263317177513,,,,awaiting_independent_review
+snowflake1939,databricks360,deutsche boerse - market data and services,B,1.0,0.9714627858153347,,,,awaiting_independent_review
+aws250,databricks830,s&p global commodity insights,B,0.9999999999999998,0.7810299144423809,,,,awaiting_independent_review
+snowflake1973,databricks750,s&p global commodity insights,B,0.9999999999999998,0.8283569189026835,,,,awaiting_independent_review
+snowflake1969,databricks1906,s&p global commodity insights,B,1.0000000000000002,0.677739634076291,,,,awaiting_independent_review
+snowflake288,databricks473,corelogic,B,0.9999999999999998,0.8526280357585813,,,,awaiting_independent_review
+snowflake293,databricks775,corelogic,B,1.0,0.7853058147954975,,,,awaiting_independent_review
+aws584,databricks945,s&p global commodity insights,B,1.0,0.951026781436712,,,,awaiting_independent_review
+snowflake1287,aws3479,carto,B,1.0000000000000002,0.857726464079011,,,,awaiting_independent_review
+snowflake297,databricks253,corelogic,B,1.0,0.82691326238619,,,,awaiting_independent_review
+databricks54,datarade591,andrews wharton inc.,C,0.9480500617337401,0.9669325738835399,,,,awaiting_independent_review
+databricks836,datarade1253,market inside data,C,0.6857239738403437,0.8054589694561621,,,,awaiting_independent_review
+databricks1535,datarade705,versium,C,0.6766890740545237,0.9453077604519948,,,,awaiting_independent_review
+databricks1202,datarade1846,versium,C,0.7909223667719402,0.977608757832279,,,,awaiting_independent_review
+aws1767,aws4348,lightcast europe,C,0.5725925257671378,0.824852923926628,,,,awaiting_independent_review
+aws560,aws4071,mnai,C,0.5581439344032589,0.6599918875486831,,,,awaiting_independent_review
+databricks1723,datarade1251,market inside data,C,0.8949520526919363,0.9530640312607709,,,,awaiting_independent_review
+databricks1064,datarade903,bridge,C,0.8140684477342038,0.926324384435619,,,,awaiting_independent_review
+databricks1740,datarade2626,techsalerator,C,0.6240255305700009,0.5121122689793047,,,,awaiting_independent_review
+databricks1372,datarade512,point topic,C,0.6528149966272857,0.7004307185884362,,,,awaiting_independent_review
+databricks1953,datarade1805,redmob,C,0.6142471827473516,0.11596500817858768,,,,awaiting_independent_review
+databricks1164,datarade1805,redmob,C,0.5745629891933591,0.11339341443584113,,,,awaiting_independent_review
+databricks158,datarade2910,techsalerator,C,0.5634632214596427,0.6064531078188998,,,,awaiting_independent_review
+databricks1525,datarade1822,versium,C,0.7984170458274187,0.8858071065046652,pending,标题省略和功能描述差别需正文复核,title,awaiting_independent_review
+snowflake1644,snowflake1654,vaisala xweather,C,0.8201927034013686,0.8396490742399757,,,,awaiting_independent_review
+databricks110,datarade1243,market inside data,C,0.8829091313853764,0.943837366863046,,,,awaiting_independent_review
+databricks1016,datarade2042,awis weather services,C,0.8271159710020755,0.9097498800675212,,,,awaiting_independent_review
+databricks274,datarade626,ultroneous technologies,C,0.7976929764469998,0.9562700480394243,,,,awaiting_independent_review
+databricks539,datarade608,factori,C,0.6500680245373519,0.8905160357901245,,,,awaiting_independent_review
+databricks1373,datarade2109,pixta ai,C,0.6717748406746944,0.7345822876520067,,,,awaiting_independent_review
+databricks1530,datarade831,centillion,C,0.5841117667566625,0.47611165830285296,,,,awaiting_independent_review
+databricks1795,datarade851,centillion,C,0.5994936642099594,0.682386021034879,,,,awaiting_independent_review
+aws1921,aws4332,lightcast europe,C,0.5827848015847145,0.8263585371539882,,,,awaiting_independent_review
+databricks942,datarade1295,socialsift,C,0.6818763366126357,0.8759828716341942,,,,awaiting_independent_review
+databricks1265,datarade843,centillion,C,0.805597751403156,0.9872394854688075,,,,awaiting_independent_review
+databricks972,datarade603,exellius systems,C,0.709675796123094,0.8814776624398176,,,,awaiting_independent_review
+databricks507,datarade2660,techsalerator,C,0.6468262335935953,0.5671618694374952,,,,awaiting_independent_review
+databricks627,datarade2021,grepsr,C,0.8755645398243392,0.9315264115644332,,,,awaiting_independent_review
+databricks1879,datarade1247,market inside data,C,0.6334811341515002,0.8700711438183264,,,,awaiting_independent_review
+databricks1803,datarade774,hithorizons,C,0.5707273650994649,0.8709348161183015,,,,awaiting_independent_review
+databricks1710,datarade831,centillion,C,0.5974977104781051,0.8098386784198528,,,,awaiting_independent_review
+databricks1802,datarade1837,versium,C,0.5660311272829389,0.9469262705682733,,,,awaiting_independent_review
+databricks1931,datarade1161,webautomation,C,0.816518272293775,0.9535086078801729,,,,awaiting_independent_review
+databricks1276,datarade2576,versium,C,0.6988693607813118,0.9642966934267335,,,,awaiting_independent_review
+snowflake336,snowflake338,"global wireless solutions, inc.",C,0.5808414162601908,0.3983061382533396,,,,awaiting_independent_review
+databricks1682,datarade1274,market inside data,C,0.8790324029120175,0.9443437526185111,,,,awaiting_independent_review
+databricks1964,datarade2533,awis weather services,C,0.6487455919110526,0.7802536838568624,,,,awaiting_independent_review
+aws1089,aws3716,gapmaps,C,0.7311938738123698,0.9601016465528568,,,,awaiting_independent_review
+databricks515,datarade3304,tagx,C,0.8589540314558366,0.9452560365484501,,,,awaiting_independent_review
+databricks1449,datarade481,alerteenz,C,0.6854217740315641,0.8925703446320804,,,,awaiting_independent_review
+databricks649,datarade1165,socialsift,C,0.7003702486912399,0.9113587024753713,,,,awaiting_independent_review
+aws1942,aws4404,lightcast europe,C,0.7056162192789159,0.8979935249310709,,,,awaiting_independent_review
+databricks429,datarade840,centillion,C,0.8024970604833934,0.983723191733376,,,,awaiting_independent_review
+databricks572,datarade1164,measurable ai,C,0.7588924262046115,0.868504358757851,,,,awaiting_independent_review
+aws1142,aws3195,safegraph,C,0.591980304414271,0.3761620019710697,,,,awaiting_independent_review
+databricks189,datarade1101,think data group,C,0.633622851981518,0.9192364561370994,,,,awaiting_independent_review
+databricks464,datarade1416,datastream group,C,0.6586594078006457,0.07845123308954811,,,,awaiting_independent_review
+databricks1373,datarade2024,pixta ai,C,0.6163112063231966,0.6793657635102668,,,,awaiting_independent_review
+databricks1,datarade2058,intuizi,C,0.7229028662420993,0.863895730396548,,,,awaiting_independent_review
+databricks444,datarade1406,infotrie,C,0.8385328215629145,0.948330835525848,,,,awaiting_independent_review
+databricks1287,datarade619,coresignal,C,0.8346275679794686,0.8898785937648501,,,,awaiting_independent_review
+databricks1681,datarade596,andrews wharton inc.,C,0.8529409100139833,0.953226738912111,,,,awaiting_independent_review
+databricks746,datarade788,solution publishing,C,0.5525395629314495,0.7776209011639043,,,,awaiting_independent_review
+databricks128,datarade3897,coresignal,C,0.6928924270799408,0.9457375590621624,,,,awaiting_independent_review
+databricks523,datarade1195,exchange data international,C,0.8025712034912814,0.9026949165067318,,,,awaiting_independent_review
+databricks958,datarade499,biscred,C,0.6201674687000557,0.4394720395103497,,,,awaiting_independent_review
+aws1529,aws4876,"beyond compliance, llc",C,0.6090837892793232,0.6965070666836404,,,,awaiting_independent_review
+databricks318,datarade825,bridge,C,0.8091003247650884,0.9668757325135117,,,,awaiting_independent_review
+databricks1866,datarade2872,techsalerator,C,0.6004394731579163,0.5194926305174805,,,,awaiting_independent_review
+databricks1196,datarade405,the data group,C,0.6474928395229066,0.9172912160866891,,,,awaiting_independent_review
+databricks897,datarade625,opoint,C,0.5770550037426632,0.7044793039908033,,,,awaiting_independent_review
+databricks1385,datarade829,centillion,C,0.5649899107598757,0.6411961527069574,,,,awaiting_independent_review
+aws1207,aws3163,likefolio,C,0.5688646104452609,0.8541235302710533,,,,awaiting_independent_review
+databricks1284,datarade1427,infotrie,C,0.901204817298347,0.9835394983004713,,,,awaiting_independent_review
+databricks989,datarade1528,forager.ai,C,0.7375650898759673,0.9206083940657873,,,,awaiting_independent_review
+databricks1102,datarade1508,webautomation,C,0.864364001321359,0.8921493428513348,,,,awaiting_independent_review
+aws1167,aws3700,adstra marketing data,C,0.5592020526692469,0.984207902794312,,,,awaiting_independent_review
+aws527,aws4175,mnai,C,0.7994877726832459,0.6720770704406728,,,,awaiting_independent_review
+databricks1686,datarade934,grepsr,C,0.8747818845273124,0.9247662270141169,,,,awaiting_independent_review
+databricks1163,datarade1009,promptcloud,C,0.6683758889889672,0.8935977997965607,,,,awaiting_independent_review
+databricks1653,datarade403,the data group,C,0.5726074631771455,0.9414707440646161,,,,awaiting_independent_review
+databricks598,datarade1723,reomnify,C,0.75883226590963,0.8467615314788783,,,,awaiting_independent_review
+databricks1492,datarade1836,versium,C,0.7630778881284477,0.9058589148403318,,,,awaiting_independent_review
+aws766,datarade2557,geolytica,C,0.6175858992760517,0.3929600884277056,,,,awaiting_independent_review
+databricks1181,datarade2153,awis weather services,C,0.8530991458803656,0.961229415912439,,,,awaiting_independent_review
+databricks836,datarade1251,market inside data,C,0.6581574714942505,0.7865805104140973,,,,awaiting_independent_review
+databricks1492,datarade1840,versium,C,0.6315002791476629,0.8953746961958289,conflict,Address 与 Email Enrichment 输出对象不同,title,awaiting_independent_review
+aws1767,aws4332,lightcast europe,C,0.6968200671813567,0.7863784895973615,,,,awaiting_independent_review
+aws437,aws3870,mnai,C,0.7349474475057455,0.9142366314437439,conflict,50% 和 100%+ 增长筛选口径冲突,title,awaiting_independent_review
+databricks1594,datarade2671,techsalerator,U,0.31177066694976435,0.5611155735392586,,,,awaiting_independent_review
+databricks1761,datarade2630,techsalerator,U,0.4511696585587809,0.5166512719027498,,,,awaiting_independent_review
+databricks1334,datarade2909,techsalerator,U,0.471238371345615,0.5033054611837284,,,,awaiting_independent_review
+databricks441,datarade2674,techsalerator,U,0.33381109394695085,0.5455638607517258,,,,awaiting_independent_review
+aws970,aws3391,likefolio,U,0.24673721052427125,0.8385846909878268,,,,awaiting_independent_review
+databricks1477,datarade2552,factori,U,0.31167972829378043,0.8926293848932024,,,,awaiting_independent_review
+databricks420,datarade1598,salutary data,U,0.25964999161500907,0.8293885145689093,,,,awaiting_independent_review
+databricks9,datarade2895,techsalerator,U,0.4227872926075524,0.47116816770847886,,,,awaiting_independent_review
+databricks829,datarade2878,techsalerator,U,0.47018339044395524,0.5012218159777104,,,,awaiting_independent_review
+databricks843,datarade2859,techsalerator,U,0.46688579465868046,0.5008045089197026,,,,awaiting_independent_review
+aws967,aws3131,likefolio,U,0.427821446664307,0.8233383560646169,,,,awaiting_independent_review
+databricks1932,datarade2919,techsalerator,U,0.40865911185650344,0.5322547729665482,,,,awaiting_independent_review
+databricks1685,datarade2628,techsalerator,U,0.33590708710190126,0.5679661488569709,,,,awaiting_independent_review
+databricks966,datarade2633,techsalerator,U,0.2972901763114005,0.4914030585076015,,,,awaiting_independent_review
+databricks1437,datarade2885,techsalerator,U,0.4139284422951863,0.4430335940541206,,,,awaiting_independent_review
+databricks749,datarade2914,techsalerator,U,0.40771065550471247,0.5271586459007648,,,,awaiting_independent_review
+aws598,aws3784,transunion,U,0.5205596844522763,0.5159152046127683,,,,awaiting_independent_review
+databricks1888,datarade2419,versium,U,0.28799455185541734,0.8280815348097929,,,,awaiting_independent_review
+aws918,aws3510,likefolio,U,0.24348967547196557,0.7141910445142959,,,,awaiting_independent_review
+databricks651,datarade2667,techsalerator,U,0.39852974221672766,0.5967989549367148,,,,awaiting_independent_review
+databricks298,datarade647,apiscrapy,U,0.37480991746594,0.3104449712551779,,,,awaiting_independent_review
+aws1172,aws3705,likefolio,U,0.30129241633934906,0.6100176669608282,,,,awaiting_independent_review
+aws1079,aws3555,likefolio,U,0.3795774287096155,0.7445300063496518,,,,awaiting_independent_review
+databricks799,datarade2669,techsalerator,U,0.3394242299422216,0.5510370044287454,,,,awaiting_independent_review
+databricks427,datarade2616,techsalerator,U,0.3506049675472836,0.5763699009075124,,,,awaiting_independent_review
+databricks461,datarade2125,techsalerator,U,0.35435677307701247,0.462489036478929,,,,awaiting_independent_review
+databricks7,datarade2894,techsalerator,U,0.48188140545081165,0.5202731231466925,,,,awaiting_independent_review
+databricks1670,datarade2627,techsalerator,U,0.3136703816422556,0.5627866056118613,,,,awaiting_independent_review
+databricks1126,datarade2342,cbonds,U,0.39655771776314497,0.4394920511383888,,,,awaiting_independent_review
+databricks1503,datarade1278,market inside data,U,0.2764682580660378,0.8519136926697893,,,,awaiting_independent_review
+aws261,aws3977,transact technology solutions,U,0.3990766689040155,0.9011730120167148,,,,awaiting_independent_review
+databricks144,datarade2639,techsalerator,U,0.3137238158247968,0.5674453467599869,,,,awaiting_independent_review
+databricks356,datarade2689,techsalerator,U,0.3433133884999755,0.5864209908723717,,,,awaiting_independent_review
+aws1034,aws3612,likefolio,U,0.18115397633172206,0.7588249145473661,,,,awaiting_independent_review
+databricks1364,datarade1877,alesco data,U,0.18426121172343335,0.6988935697885792,,,,awaiting_independent_review
+aws943,aws3272,likefolio,U,0.3986762399952266,0.8353274621463506,,,,awaiting_independent_review
+aws567,aws3935,mnai,U,0.19638767736164095,0.7152299105155066,,,,awaiting_independent_review
+databricks1065,datarade2881,techsalerator,U,0.4770365044886993,0.5499852479518217,,,,awaiting_independent_review
+aws1125,aws3412,likefolio,U,0.3914477956463432,0.7823095056341829,,,,awaiting_independent_review
+databricks456,datarade2874,techsalerator,U,0.47833479862038236,0.501021446332328,,,,awaiting_independent_review
+databricks737,datarade685,opoint,U,0.3938423706814403,0.506700947519856,,,,awaiting_independent_review
+databricks1759,datarade658,solution publishing,U,0.5283056418824316,0.8648220025625101,,,,awaiting_independent_review
+databricks1688,datarade2673,techsalerator,U,0.3733507690141888,0.5459657375564995,,,,awaiting_independent_review
+databricks492,datarade2923,techsalerator,U,0.47899119196429535,0.5095442849486408,,,,awaiting_independent_review
+databricks1892,datarade2689,techsalerator,U,0.3393924629359632,0.5445225866112817,,,,awaiting_independent_review
+databricks1304,datarade2691,techsalerator,U,0.3360509579356205,0.6054914316156323,,,,awaiting_independent_review
+databricks1304,datarade2685,techsalerator,U,0.3196653486413243,0.5862323138897001,,,,awaiting_independent_review
+databricks1340,datarade2852,techsalerator,U,0.4925130867618222,0.5293871364834971,,,,awaiting_independent_review
+aws1034,aws3646,likefolio,U,0.35200313869819116,0.7631473856463243,,,,awaiting_independent_review
+databricks814,datarade2657,techsalerator,U,0.31069745930708953,0.5519709847271009,,,,awaiting_independent_review
+snowflake1319,aws3099,carto,U,0.32235788336516935,0.6799125142111413,,,,awaiting_independent_review
+aws1122,aws3594,likefolio,U,0.31028940629059765,0.8283658426457088,,,,awaiting_independent_review
+databricks1079,datarade2687,techsalerator,U,0.33646034427371413,0.5335715176398416,,,,awaiting_independent_review
+databricks1956,datarade2636,techsalerator,U,0.3106496086427092,0.5832403553426898,,,,awaiting_independent_review
+databricks388,datarade2090,techsalerator,U,0.42783750233950785,0.5371268409250834,,,,awaiting_independent_review
+aws1207,aws3604,likefolio,U,0.4432618355991202,0.8557763138979022,,,,awaiting_independent_review
+databricks1816,datarade2629,techsalerator,U,0.32041229151102324,0.5625463771003127,,,,awaiting_independent_review
+aws1949,aws4274,lightcast europe,U,0.5126513389740537,0.7467914017773418,,,,awaiting_independent_review
+databricks623,datarade514,consumer edge,U,0.47638704721430425,0.7892794169323595,,,,awaiting_independent_review
+databricks445,datarade2851,techsalerator,U,0.5021881092393828,0.5377403873286852,,,,awaiting_independent_review
+snowflake2207,aws4604,dodge construction network,U,0.5447097212543245,0.9215251632802594,,,,awaiting_independent_review
+databricks9,datarade2854,techsalerator,U,0.4850509330004404,0.5070816127598815,,,,awaiting_independent_review
+databricks474,databricks1962,analyticsiq,U,1.0000000000000002,0.2321482404864288,,,,awaiting_independent_review
+databricks749,datarade2916,techsalerator,U,0.41542557529658175,0.528236833065297,,,,awaiting_independent_review
+databricks1839,datarade2900,techsalerator,U,0.49562917555951663,0.5392441951883831,,,,awaiting_independent_review
+databricks705,datarade2896,techsalerator,U,0.42316344434998016,0.45616717312317234,,,,awaiting_independent_review
+databricks213,datarade2670,techsalerator,U,0.34783043869485886,0.5632430052224704,,,,awaiting_independent_review
+databricks1816,datarade2630,techsalerator,U,0.3375784468004832,0.5432172758914037,,,,awaiting_independent_review
+databricks492,datarade2870,techsalerator,U,0.5026012767005544,0.529239203792527,,,,awaiting_independent_review
+databricks974,datarade2914,techsalerator,U,0.4858152229467297,0.522518988248729,,,,awaiting_independent_review
+databricks256,datarade2891,techsalerator,U,0.4741776829037977,0.5020440623927656,,,,awaiting_independent_review
+aws1791,aws4417,lightcast europe,U,0.5295182458442627,0.7785946892061298,,,,awaiting_independent_review
+databricks1079,datarade2667,techsalerator,U,0.31715929608912785,0.5552689362600904,,,,awaiting_independent_review
+snowflake1904,databricks1070,serif health,U,0.4679093006910909,0.5841015228095079,,,,awaiting_independent_review
+databricks356,datarade2653,techsalerator,U,0.3131229846013764,0.5924931850191746,,,,awaiting_independent_review
+aws1088,aws3376,likefolio,U,0.27499592142378265,0.8365642156290701,conflict,Home Goods 与 Pharmaceutical 主题冲突,title,awaiting_independent_review
+databricks1587,datarade2852,techsalerator,U,0.48068046647617624,0.5129435170065552,conflict,挪威与斯洛伐克地域冲突,title,awaiting_independent_review
+databricks651,datarade2672,techsalerator,U,0.39339394854238385,0.5892758536855326,conflict,日本与罗马尼亚范围冲突,title,awaiting_independent_review
+aws891,aws3046,dun & bradstreet,U,0.46863250796235983,0.9504479442750776,conflict,2024年2月与2022年8月时段不一致,title,awaiting_independent_review
+databricks1509,datarade2865,techsalerator,U,0.47123074150352584,0.49862629183826995,conflict,立陶宛与菲律宾地域冲突,title,awaiting_independent_review
+aws643,datarade3238,40geo,not_recalled,0.0,0.017462818753306096,,,,awaiting_independent_review
+snowflake990,datarade4346,accern,not_recalled,0.057203783174858115,0.2603854158099537,,,,awaiting_independent_review
+snowflake988,datarade4274,accern,not_recalled,0.3406537767799381,0.3221873807909153,,,,awaiting_independent_review
+snowflake991,datarade4273,accern,not_recalled,0.28912615725328517,0.21968758005019973,,,,awaiting_independent_review
+snowflake344,snowflake370,accutrend data corporation,not_recalled,0.0,0.06720082896308065,,,,awaiting_independent_review
+snowflake356,snowflake373,accutrend data corporation,not_recalled,0.0,0.10865756049464263,,,,awaiting_independent_review
+snowflake359,snowflake373,accutrend data corporation,not_recalled,0.052299637179099676,0.1344223522071498,,,,awaiting_independent_review
+databricks647,databricks1559,accuweather,not_recalled,0.05133253792152648,0.1976095549148242,,,,awaiting_independent_review
+databricks938,databricks1067,accuweather,not_recalled,0.0,0.257319962488242,,,,awaiting_independent_review
+databricks938,databricks778,accuweather,not_recalled,0.0,0.08443489370397335,,,,awaiting_independent_review
+aws1128,datarade3747,acxiom,not_recalled,0.0,0.015333361922564516,,,,awaiting_independent_review
+snowflake221,aws3237,acxiom,not_recalled,0.0,0.011692458831609617,,,,awaiting_independent_review
+aws974,datarade3753,acxiom,not_recalled,0.1357663983940785,0.061983992841630545,,,,awaiting_independent_review
+aws1067,aws3491,adstra marketing data,not_recalled,0.25860516566903446,0.2287668401313301,,,,awaiting_independent_review
+aws1020,aws3157,adstra marketing data,not_recalled,0.15259098531949594,0.15746413304841125,,,,awaiting_independent_review
+aws924,aws3493,adstra marketing data,not_recalled,0.0,0.07996671828646597,,,,awaiting_independent_review
+snowflake1910,snowflake1911,aimpoint digital,not_recalled,0.0,0.06366913832056705,,,,awaiting_independent_review
+databricks1822,datarade481,alerteenz,not_recalled,0.0051957248920634505,0.10065261564793289,,,,awaiting_independent_review
+databricks965,datarade530,alerteenz,not_recalled,0.004167221628307156,0.10800353256964015,,,,awaiting_independent_review
+databricks870,datarade529,alerteenz,not_recalled,0.00683525123852128,0.09319787243308947,,,,awaiting_independent_review
+databricks1783,datarade1134,alesco data,not_recalled,0.06739899842503867,0.02948909469104646,,,,awaiting_independent_review
+databricks322,datarade2326,alesco data,not_recalled,0.08013430548882144,0.08918929374770511,,,,awaiting_independent_review
+databricks796,datarade1133,alesco data,not_recalled,0.030950036932519975,0.03703299618973171,,,,awaiting_independent_review
+aws602,aws4090,algoseek,not_recalled,0.1029835066357778,0.307439552296042,,,,awaiting_independent_review
+aws610,aws3774,algoseek,not_recalled,0.09334647825816604,0.364681118357194,,,,awaiting_independent_review
+aws268,aws3805,algoseek,not_recalled,0.09520965810396112,0.17194995546322375,,,,awaiting_independent_review
+snowflake1351,aws3654,alliant,not_recalled,0.0,0.2653989804784687,,,,awaiting_independent_review
+snowflake1335,aws4975,alliant,not_recalled,0.0,0.11459324640395563,,,,awaiting_independent_review
+snowflake1353,aws3352,alliant,not_recalled,0.0,0.2755556321695287,,,,awaiting_independent_review
+aws224,aws3762,amenity analytics,not_recalled,0.10186777572139953,0.2696690732306474,,,,awaiting_independent_review
+aws221,aws3766,amenity analytics,not_recalled,0.11999655874161586,0.2693002612927199,,,,awaiting_independent_review
+aws235,aws3766,amenity analytics,not_recalled,0.2543617958347084,0.3987737570164373,,,,awaiting_independent_review
+aws2279,databricks252,analyticsiq,not_recalled,0.0,0.10343466690725282,,,,awaiting_independent_review
+snowflake1439,databricks1962,analyticsiq,not_recalled,0.11239315595102219,0.12697240850692176,,,,awaiting_independent_review
+aws931,databricks1292,analyticsiq,not_recalled,0.0,0.1666606392161719,,,,awaiting_independent_review
+databricks54,snowflake2074,andrews wharton inc.,not_recalled,0.0,0.31963662479721133,,,,awaiting_independent_review
+snowflake2067,datarade597,andrews wharton inc.,not_recalled,0.0352443276724279,0.25424338246936706,,,,awaiting_independent_review
+databricks599,datarade598,andrews wharton inc.,not_recalled,0.17488938892424263,0.09312115389306624,,,,awaiting_independent_review
+snowflake2289,snowflake2290,apexanalytix,not_recalled,0.0,0.3825748297249163,,,,awaiting_independent_review
+databricks1440,datarade1155,apiscrapy,not_recalled,0.0187223955885111,0.05854398280871304,,,,awaiting_independent_review
+databricks1744,datarade1098,apiscrapy,not_recalled,0.028081346430001083,0.08647366714488604,,,,awaiting_independent_review
+databricks652,datarade821,apiscrapy,not_recalled,0.02018024357715451,0.03225692195420551,,,,awaiting_independent_review
+snowflake505,snowflake504,atgeir solutions inc,not_recalled,0.0,0.016902298568941924,,,,awaiting_independent_review
+snowflake506,snowflake504,atgeir solutions inc,not_recalled,0.0,0.020279547050215663,,,,awaiting_independent_review
+databricks348,datarade245,awis weather services,not_recalled,0.05516460219016904,0.22102071003980572,,,,awaiting_independent_review
+databricks1016,datarade228,awis weather services,not_recalled,0.03145082165545729,0.19411776538446282,,,,awaiting_independent_review
+databricks1072,datarade221,awis weather services,not_recalled,0.18154251204472474,0.1039369018229804,,,,awaiting_independent_review
+snowflake848,datarade1382,axovision,not_recalled,0.06847973047334055,0.019251367298078224,,,,awaiting_independent_review
+snowflake846,datarade2531,axovision,not_recalled,0.4207703131373525,0.19099232484005954,,,,awaiting_independent_review
+snowflake845,datarade2475,axovision,not_recalled,0.39197502672275036,0.20973347481838836,,,,awaiting_independent_review
+databricks1446,datarade588,batchservice,not_recalled,0.0031677555858823513,0.06284778511107554,,,,awaiting_independent_review
+databricks546,datarade1348,batchservice,not_recalled,0.002870103475228037,0.0679480196394211,,,,awaiting_independent_review
+databricks1446,datarade1581,batchservice,not_recalled,0.0,0.07039790682435074,,,,awaiting_independent_review
+aws577,aws3987,battlefin,not_recalled,0.003622046123023513,0.1491301802425474,,,,awaiting_independent_review
+aws262,aws3863,battlefin,not_recalled,0.18152511449309,0.15833329094781326,,,,awaiting_independent_review
+aws419,aws3984,battlefin,not_recalled,0.0,0.15696486051820102,,,,awaiting_independent_review
+aws1077,datarade4306,bdex,not_recalled,0.0,0.1062284168878418,,,,awaiting_independent_review
+snowflake381,datarade4306,bdex,not_recalled,0.007067699059283962,0.07947608743857146,,,,awaiting_independent_review
+snowflake381,datarade1461,bdex,not_recalled,0.0,0.11263081924805027,,,,awaiting_independent_review
+databricks865,datarade1766,bigdbm,not_recalled,0.08042313004922896,0.15690438680107008,,,,awaiting_independent_review
+databricks1728,datarade1785,bigdbm,not_recalled,0.30400630877142265,0.2205069405171432,,,,awaiting_independent_review
+databricks1683,datarade1765,bigdbm,not_recalled,0.23846524835657149,0.2975606438677825,,,,awaiting_independent_review
+databricks305,datarade574,birds eye blue,not_recalled,0.30580019049362756,0.40706366290429813,,,,awaiting_independent_review
+databricks538,datarade442,birds eye blue,not_recalled,0.2962732136310361,0.42199591146587656,,,,awaiting_independent_review
+snowflake2316,datarade3200,bitvore,not_recalled,0.0,0.06850923751960304,,,,awaiting_independent_review
+snowflake2310,datarade3199,bitvore,not_recalled,0.0,0.10360525148753183,,,,awaiting_independent_review
+snowflake2310,datarade3200,bitvore,not_recalled,0.0,0.0845170792867098,,,,awaiting_independent_review
+databricks1588,datarade885,bizwatch network & consumerwatch network,not_recalled,0.039167897067352256,0.02667682569330089,,,,awaiting_independent_review
+databricks1484,datarade854,bizwatch network & consumerwatch network,not_recalled,0.1241639612711239,0.037566795762662704,,,,awaiting_independent_review
+databricks1588,datarade884,bizwatch network & consumerwatch network,not_recalled,0.16641998904521307,0.01429173684434912,,,,awaiting_independent_review
+aws620,aws3877,blue fire ai,not_recalled,0.3706391083251715,0.2689070923313461,,,,awaiting_independent_review
+aws605,aws4068,blue fire ai,not_recalled,0.058802078110738856,0.18427994284233398,,,,awaiting_independent_review
+aws428,aws4086,blue fire ai,not_recalled,0.3356229322185315,0.360798044897531,,,,awaiting_independent_review
+databricks1421,datarade4007,bolddata,not_recalled,0.06329888212320432,0.04637216314249366,,,,awaiting_independent_review
+databricks63,datarade184,bolddata,not_recalled,0.3516960027947611,0.1457452281931127,,,,awaiting_independent_review
+databricks1306,datarade3701,bolddata,not_recalled,0.0,0.04639609591153443,,,,awaiting_independent_review
+snowflake1896,databricks1267,bond brand loyalty,not_recalled,0.11621961497836135,0.0980757591215265,,,,awaiting_independent_review
+snowflake768,aws3752,brain,not_recalled,0.22238506740586952,0.06331227662724451,,,,awaiting_independent_review
+aws214,aws3768,brain,not_recalled,0.06800660943481426,0.10763467448275417,,,,awaiting_independent_review
+aws233,aws3764,brain,not_recalled,0.06221262375460972,0.035695443415638226,,,,awaiting_independent_review
+aws1597,aws4353,breezometer,not_recalled,0.07645660985121974,0.16744303869029467,,,,awaiting_independent_review
+aws1555,aws4292,breezometer,not_recalled,0.0,0.2440534866528263,,,,awaiting_independent_review
+aws1435,aws4432,breezometer,not_recalled,0.07432883825303407,0.43822373267534764,,,,awaiting_independent_review
+databricks1146,datarade901,bridge,not_recalled,0.07257838678609267,0.25296293163986794,,,,awaiting_independent_review
+databricks1146,datarade903,bridge,not_recalled,0.037114880854316516,0.04691604656661353,,,,awaiting_independent_review
+databricks1153,datarade902,bridge,not_recalled,0.0411698522105831,0.020918923889802644,,,,awaiting_independent_review
+databricks1169,datarade2973,bright data,not_recalled,0.0,0.03399762329654908,,,,awaiting_independent_review
+snowflake1255,datarade1635,bright data,not_recalled,0.012479493477075543,0.04248323105528508,,,,awaiting_independent_review
+snowflake1269,datarade1395,bright data,not_recalled,0.023155951469274978,0.026531777076879492,,,,awaiting_independent_review
+aws1060,datarade4178,burbio,not_recalled,0.0,0.04846370806111488,,,,awaiting_independent_review
+aws1060,datarade4179,burbio,not_recalled,0.1777072449700659,0.150078771301259,,,,awaiting_independent_review
+aws1060,aws3658,burbio,not_recalled,0.0,0.07573841602770356,,,,awaiting_independent_review
+databricks1845,datarade518,canaria inc.,not_recalled,0.21483218861305797,0.18048809493101306,,,,awaiting_independent_review
+databricks1845,datarade461,canaria inc.,not_recalled,0.04656931167400612,0.1470468043397724,,,,awaiting_independent_review
+databricks683,datarade522,canaria inc.,not_recalled,0.1733471046246672,0.19800235656863685,,,,awaiting_independent_review
+snowflake1321,databricks475,carto,not_recalled,0.0,0.13607491455163287,,,,awaiting_independent_review
+aws983,databricks1376,carto,not_recalled,0.28294714650276526,0.24403618229381624,,,,awaiting_independent_review
+snowflake1319,aws3193,carto,not_recalled,0.0,0.17194025702253793,,,,awaiting_independent_review
+aws950,aws3674,"catalyst - earth data, simplified",not_recalled,0.11531048639433958,0.42306374039457145,,,,awaiting_independent_review
+databricks1167,datarade2344,cbonds,not_recalled,0.23009309285291193,0.425199945353052,,,,awaiting_independent_review
+databricks1037,datarade2346,cbonds,not_recalled,0.22298694951779488,0.48778331326085833,,,,awaiting_independent_review
+databricks1037,datarade1722,cbonds,not_recalled,0.22840770910855906,0.04771701941901411,,,,awaiting_independent_review
+databricks1795,datarade1739,centillion,not_recalled,0.0037697806027175216,0.007324639889354233,,,,awaiting_independent_review
+databricks1385,datarade132,centillion,not_recalled,0.0,0.0012620468159193791,,,,awaiting_independent_review
+databricks1554,datarade841,centillion,not_recalled,0.03493197399230645,0.018025550361417942,,,,awaiting_independent_review
+snowflake936,datarade3826,clarity ai,not_recalled,0.0,0.08659740479917671,,,,awaiting_independent_review
+snowflake936,datarade3825,clarity ai,not_recalled,0.0,0.08223287038231228,,,,awaiting_independent_review
+snowflake936,datarade3828,clarity ai,not_recalled,0.0,0.14936266229100856,,,,awaiting_independent_review
+databricks1491,datarade1810,clearscore,not_recalled,0.08557697124387868,0.13454477927806271,,,,awaiting_independent_review
+databricks1491,datarade2126,clearscore,not_recalled,0.09334158441510784,0.13918497074747055,,,,awaiting_independent_review
+databricks1491,datarade1371,clearscore,not_recalled,0.004847817754065356,0.10709098787068236,,,,awaiting_independent_review
+snowflake1501,snowflake1497,cmd+rvl (command reveal),not_recalled,0.01738426242997747,0.046074123851556084,,,,awaiting_independent_review
+snowflake1501,snowflake1500,cmd+rvl (command reveal),not_recalled,0.11838800153549618,0.16569260485118148,,,,awaiting_independent_review
+snowflake1501,snowflake1498,cmd+rvl (command reveal),not_recalled,0.12333400651357367,0.4778894158204777,,,,awaiting_independent_review
+aws2589,aws5009,codeline oy,not_recalled,0.1353911993613495,0.019011290491625893,,,,awaiting_independent_review
+databricks1812,datarade484,consumer edge,not_recalled,0.10809513716966446,0.20195613991814668,,,,awaiting_independent_review
+databricks653,datarade484,consumer edge,not_recalled,0.1905765772138629,0.2638469025133739,,,,awaiting_independent_review
+databricks1066,datarade484,consumer edge,not_recalled,0.1314175675659288,0.20348763164605402,,,,awaiting_independent_review
+snowflake291,databricks216,corelogic,not_recalled,0.0,0.008330689110185438,,,,awaiting_independent_review
+snowflake291,databricks253,corelogic,not_recalled,0.0,0.02539692427407772,,,,awaiting_independent_review
+snowflake302,databricks1308,corelogic,not_recalled,0.0,0.01751107230933103,,,,awaiting_independent_review
+databricks1244,datarade505,coresignal,not_recalled,0.05186316522979,0.04971044731802923,,,,awaiting_independent_review
+databricks280,datarade881,coresignal,not_recalled,0.08877276506858657,0.07903265012099689,,,,awaiting_independent_review
+databricks727,datarade619,coresignal,not_recalled,0.22303778341595076,0.14102199124155043,,,,awaiting_independent_review
+databricks970,datarade1231,crawlbee,not_recalled,0.04621697265904056,0.020916053280159698,,,,awaiting_independent_review
+databricks1967,datarade1202,crawlbee,not_recalled,0.2004370111193285,0.17680386485011046,,,,awaiting_independent_review
+databricks1252,datarade1264,crawlbee,not_recalled,0.03271608260000798,0.019350306897295062,,,,awaiting_independent_review
+snowflake1242,snowflake1244,crisp,not_recalled,0.06805794427181375,0.594642388842916,,,,awaiting_independent_review
+databricks1550,databricks125,"crisp, inc.",not_recalled,0.0,0.15194319541839987,,,,awaiting_independent_review
+databricks1550,databricks2006,"crisp, inc.",not_recalled,0.06370485184242596,0.562722722160097,,,,awaiting_independent_review
+databricks1550,databricks656,"crisp, inc.",not_recalled,0.07229737011661493,0.5651385140398693,,,,awaiting_independent_review
+snowflake79,snowflake83,crunchbase,not_recalled,0.0,0.21190250242326006,,,,awaiting_independent_review
+snowflake80,snowflake81,crunchbase,not_recalled,0.0,0.11172157970308044,,,,awaiting_independent_review
+snowflake79,snowflake82,crunchbase,not_recalled,0.0,0.21005583975388115,,,,awaiting_independent_review
+aws225,aws3045,csrhub,not_recalled,0.15944004640206486,0.31185379293408305,,,,awaiting_independent_review
+databricks1869,datarade1530,ctos basis,not_recalled,0.05981854121275637,0.028544410846987184,,,,awaiting_independent_review
+databricks1722,datarade838,ctos basis,not_recalled,0.10541319660404422,0.07208226398484342,,,,awaiting_independent_review
+databricks1869,datarade1531,ctos basis,not_recalled,0.1016338403812809,0.030704940610505667,,,,awaiting_independent_review
+databricks413,datarade3978,customweather,not_recalled,0.048908137323987536,0.04086952255194884,,,,awaiting_independent_review
+databricks1093,datarade4094,customweather,not_recalled,0.2995031535476849,0.19921346168433404,,,,awaiting_independent_review
+databricks1331,datarade1418,customweather,not_recalled,0.25411852260014933,0.4435340346451903,,,,awaiting_independent_review
+databricks1391,datarade706,cybba inc.,not_recalled,0.19819134516866155,0.3304180556702843,,,,awaiting_independent_review
+databricks1935,datarade1512,cybba inc.,not_recalled,0.26852602898016037,0.3555024560363693,,,,awaiting_independent_review
+databricks362,datarade706,cybba inc.,not_recalled,0.14291167785670317,0.3303995039417377,,,,awaiting_independent_review
+snowflake2057,snowflake2059,cybersyn,not_recalled,0.0,0.22961741079153317,,,,awaiting_independent_review
+snowflake2049,snowflake2064,cybersyn,not_recalled,0.0,0.1452733924967762,,,,awaiting_independent_review
+snowflake2056,snowflake2063,cybersyn,not_recalled,0.0,0.18230071276769844,,,,awaiting_independent_review
+snowflake261,snowflake262,data axle,not_recalled,0.0,0.08134486516435387,,,,awaiting_independent_review
+aws1108,datarade3035,data axle,not_recalled,0.0,0.08390921409948834,,,,awaiting_independent_review
+snowflake261,datarade3035,data axle,not_recalled,0.0,0.11742132231393722,,,,awaiting_independent_review
+snowflake527,snowflake530,data n dashboards,not_recalled,0.0,0.0067356197648214345,,,,awaiting_independent_review
+snowflake528,snowflake530,data n dashboards,not_recalled,0.0,0.016263960885998754,,,,awaiting_independent_review
+aws2362,datarade1777,datamam,not_recalled,0.08617220769249792,0.04303611896446025,,,,awaiting_independent_review
+aws2322,datarade1781,datamam,not_recalled,0.006110599369563642,0.04222457525430937,,,,awaiting_independent_review
+aws2387,datarade1782,datamam,not_recalled,0.008930575892665491,0.04705779088896993,,,,awaiting_independent_review
+snowflake1869,datarade878,datandard,not_recalled,0.012465789564658157,0.016785547567686618,,,,awaiting_independent_review
+snowflake1869,aws4724,datandard,not_recalled,0.0,0.006862052222200048,,,,awaiting_independent_review
+snowflake1869,aws4734,datandard,not_recalled,0.0,0.009241284246007538,,,,awaiting_independent_review
+snowflake2239,datarade455,dataplor,not_recalled,0.0,0.09950770658188418,,,,awaiting_independent_review
+snowflake2240,datarade455,dataplor,not_recalled,0.0,0.08177368719986128,,,,awaiting_independent_review
+snowflake2237,datarade455,dataplor,not_recalled,0.024954865666608508,0.22994534579925166,,,,awaiting_independent_review
+databricks443,datarade1420,datastream group,not_recalled,0.17332657618716282,0.05055315331207148,,,,awaiting_independent_review
+databricks820,datarade1412,datastream group,not_recalled,0.13531823792251366,0.05128185708041074,,,,awaiting_independent_review
+databricks178,datarade4268,datastream group,not_recalled,0.09682948811580516,0.04991594704475492,,,,awaiting_independent_review
+snowflake118,databricks987,datavant,not_recalled,0.0,0.24328609566095669,,,,awaiting_independent_review
+aws1533,databricks987,datavant,not_recalled,0.0,0.020309664291093408,,,,awaiting_independent_review
+snowflake1601,snowflake1606,deep sync,not_recalled,0.0,0.30329872941488134,,,,awaiting_independent_review
+snowflake1595,snowflake1596,deep sync,not_recalled,0.09233491222653605,0.32570375526060785,,,,awaiting_independent_review
+databricks1192,snowflake1596,deep sync,not_recalled,0.09233491222653605,0.3306167256437574,,,,awaiting_independent_review
+databricks104,databricks1369,definitive healthcare,not_recalled,0.0,0.0945073150283044,,,,awaiting_independent_review
+databricks873,databricks1369,definitive healthcare,not_recalled,0.0,0.019684465905171027,,,,awaiting_independent_review
+snowflake1682,databricks1369,definitive healthcare,not_recalled,0.0,0.03699898569973951,,,,awaiting_independent_review
+snowflake1937,databricks84,deutsche boerse - market data and services,not_recalled,0.0628131048658358,0.0764796239102292,,,,awaiting_independent_review
+databricks1551,databricks1626,deutsche boerse - market data and services,not_recalled,0.1738696856175375,0.1095137581019661,,,,awaiting_independent_review
+databricks1393,databricks175,deutsche boerse - market data and services,not_recalled,0.18294058855576695,0.092468053515174,,,,awaiting_independent_review
+snowflake1922,snowflake1930,diesel labs,not_recalled,0.0,0.4468610548540816,,,,awaiting_independent_review
+snowflake1922,aws4703,diesel labs,not_recalled,0.2334712200431463,0.46885444985430097,,,,awaiting_independent_review
+snowflake1922,aws4741,diesel labs,not_recalled,0.0,0.3113101200725193,,,,awaiting_independent_review
+snowflake2209,aws4577,dodge construction network,not_recalled,0.0,0.03299200597149822,,,,awaiting_independent_review
+aws1217,aws4633,dodge construction network,not_recalled,0.0,0.059173237625423245,,,,awaiting_independent_review
+aws1940,aws4492,dodge construction network,not_recalled,0.0,0.08939252076685784,,,,awaiting_independent_review
+snowflake723,datarade385,doorda,not_recalled,0.03003869787661603,0.04135067880612636,,,,awaiting_independent_review
+snowflake723,datarade387,doorda,not_recalled,0.02768335485043403,0.04443456463306376,,,,awaiting_independent_review
+snowflake726,datarade385,doorda,not_recalled,0.0,0.0008078002672917624,,,,awaiting_independent_review
+databricks147,datarade1803,driveniq,not_recalled,0.04231727175353597,0.023441515361503115,,,,awaiting_independent_review
+databricks1875,datarade2070,driveniq,not_recalled,0.05942602534070584,0.023323303569877434,,,,awaiting_independent_review
+databricks1375,datarade2068,driveniq,not_recalled,0.0709196875909485,0.03832200598218938,,,,awaiting_independent_review
+aws892,aws3057,dun & bradstreet,not_recalled,0.083288065670613,0.009338481303043341,,,,awaiting_independent_review
+snowflake1422,aws3051,dun & bradstreet,not_recalled,0.0377119929219333,0.6655136937754534,,,,awaiting_independent_review
+snowflake1428,aws3054,dun & bradstreet,not_recalled,0.0,0.014495621451987673,,,,awaiting_independent_review
+snowflake2567,datarade3162,echo analytics,not_recalled,0.035087424862255814,0.04155985355309158,,,,awaiting_independent_review
+snowflake2566,datarade2376,echo analytics,not_recalled,0.0,0.04290480834953202,,,,awaiting_independent_review
+snowflake2571,datarade2376,echo analytics,not_recalled,0.0,0.02568964230885808,,,,awaiting_independent_review
+snowflake410,snowflake422,element data,not_recalled,0.0,0.01676672821371378,,,,awaiting_independent_review
+snowflake408,snowflake421,element data,not_recalled,0.0,0.012898902437656783,,,,awaiting_independent_review
+snowflake397,snowflake412,element data,not_recalled,0.0,0.018994988962900156,,,,awaiting_independent_review
+snowflake1330,databricks313,epsilon,not_recalled,0.0,0.13744862611573824,,,,awaiting_independent_review
+snowflake1330,databricks646,epsilon,not_recalled,0.0,0.0790086442597906,,,,awaiting_independent_review
+snowflake1330,databricks109,epsilon,not_recalled,0.0,0.08655325751470949,,,,awaiting_independent_review
+snowflake1870,databricks922,equiduct,not_recalled,0.0,0.3155506436798009,,,,awaiting_independent_review
+snowflake1870,databricks1416,equiduct,not_recalled,0.0,0.10948647907255152,,,,awaiting_independent_review
+snowflake1870,databricks467,equiduct,not_recalled,0.07176809571828564,0.06628446450948133,,,,awaiting_independent_review
+snowflake1400,aws3740,equifax,not_recalled,0.0,0.02888553352382459,,,,awaiting_independent_review
+snowflake1404,aws3740,equifax,not_recalled,0.0,0.08274303289273569,,,,awaiting_independent_review
+snowflake1405,aws3740,equifax,not_recalled,0.0,0.0867083595779595,,,,awaiting_independent_review
+snowflake1525,snowflake2488,equilar,not_recalled,0.0,0.0325924291322141,,,,awaiting_independent_review
+snowflake2487,snowflake2488,equilar,not_recalled,0.0,0.07443000451474913,,,,awaiting_independent_review
+snowflake2489,snowflake2488,equilar,not_recalled,0.0,0.09658464932702898,,,,awaiting_independent_review
+aws284,aws4179,esg book,not_recalled,0.0,0.033320948115904726,,,,awaiting_independent_review
+aws394,aws4123,esg book,not_recalled,0.0,0.07785587347702028,,,,awaiting_independent_review
+aws392,aws4179,esg book,not_recalled,0.16646695845277992,0.043943905638330845,,,,awaiting_independent_review
+databricks1557,datarade4292,exchange data international,not_recalled,0.029264146046614706,0.02515098993024445,,,,awaiting_independent_review
+snowflake269,datarade3848,exchange data international,not_recalled,0.039083650728514746,0.020352430559373275,,,,awaiting_independent_review
+databricks1381,datarade1195,exchange data international,not_recalled,0.275094509569367,0.389885313468068,,,,awaiting_independent_review
+databricks972,datarade818,exellius systems,not_recalled,0.08646955377867334,0.05882009243144989,,,,awaiting_independent_review
+databricks1995,datarade472,exellius systems,not_recalled,0.12098190116654545,0.15330222753478676,,,,awaiting_independent_review
+databricks1709,datarade603,exellius systems,not_recalled,0.00432841954350255,0.04798227637316946,,,,awaiting_independent_review
+databricks1042,datarade914,exoma services,not_recalled,0.17029822976693906,0.12783715023504713,,,,awaiting_independent_review
+databricks993,datarade1963,exoma services,not_recalled,0.041883838097462676,0.019186844724758918,,,,awaiting_independent_review
+databricks471,datarade940,exoma services,not_recalled,0.06452766008214064,0.018650374867077896,,,,awaiting_independent_review
+aws750,databricks1078,experian,not_recalled,0.0,0.019798342631835317,,,,awaiting_independent_review
+aws750,aws2988,experian,not_recalled,0.21017197570805476,0.33157337501696527,,,,awaiting_independent_review
+aws743,aws2959,experian,not_recalled,0.08340276863568094,0.05169921873293757,,,,awaiting_independent_review
+snowflake2118,datarade3425,extractalpha,not_recalled,0.2566913846008214,0.49430443073677555,,,,awaiting_independent_review
+snowflake2119,datarade3425,extractalpha,not_recalled,0.0,0.01725091015717198,,,,awaiting_independent_review
+snowflake2118,datarade3423,extractalpha,not_recalled,0.0,0.08476490838708875,,,,awaiting_independent_review
+snowflake322,datarade4351,facteus,not_recalled,0.10688062760761957,0.12856167717577324,,,,awaiting_independent_review
+aws157,datarade4351,facteus,not_recalled,0.11341476899386649,0.05935666630474424,pending,回测产品与合成交易数据范围差别需进一步核对,title,awaiting_independent_review
+snowflake322,datarade3778,facteus,not_recalled,0.11558339350743593,0.133157725031494,,,,awaiting_independent_review
+snowflake1794,datarade3347,factori,not_recalled,0.04423291804140562,0.1603459451269367,,,,awaiting_independent_review
+snowflake1793,datarade1515,factori,not_recalled,0.0,0.0014339969265506052,,,,awaiting_independent_review
+databricks769,datarade2016,factori,not_recalled,0.057897279985731354,0.1315087436301244,,,,awaiting_independent_review
+aws1065,aws3335,factori technologies pte. ltd.,not_recalled,0.10719802088373717,0.028419741308572735,,,,awaiting_independent_review
+aws1065,aws3601,factori technologies pte. ltd.,not_recalled,0.0634059945680863,0.025263542642635247,,,,awaiting_independent_review
+aws1065,aws3337,factori technologies pte. ltd.,not_recalled,0.08547049399979083,0.031067316303343143,,,,awaiting_independent_review
+snowflake2548,snowflake2552,facts and dimensions ltd,not_recalled,0.0,0.02648139320749077,,,,awaiting_independent_review
+snowflake2549,snowflake2550,facts and dimensions ltd,not_recalled,0.033839113542026004,0.021419697471659272,,,,awaiting_independent_review
+snowflake2549,snowflake2552,facts and dimensions ltd,not_recalled,0.04689925508782896,0.03220977898648455,,,,awaiting_independent_review
+snowflake955,datarade3974,factset,not_recalled,0.053502220812463454,0.03660127241197755,,,,awaiting_independent_review
+snowflake895,datarade3976,factset,not_recalled,0.09929741868949635,0.03916798043733737,,,,awaiting_independent_review
+snowflake954,datarade3976,factset,not_recalled,0.0,0.035098795470427616,,,,awaiting_independent_review
+aws2769,aws3736,first street,not_recalled,0.11015433111266919,0.15827220227624045,,,,awaiting_independent_review
+aws2769,aws3737,first street,not_recalled,0.1205691295203929,0.16295478580452846,,,,awaiting_independent_review
+aws2769,aws3727,first street,not_recalled,0.11931746674370212,0.161169866351858,,,,awaiting_independent_review
+snowflake2252,databricks2010,flashintel,not_recalled,0.04893123717087063,0.012481491280499149,,,,awaiting_independent_review
+snowflake2251,databricks2010,flashintel,not_recalled,0.2151146197567112,0.0785368606838096,,,,awaiting_independent_review
+snowflake1235,aws4138,flipside crypto,not_recalled,0.005684278044584648,0.08738554949255785,,,,awaiting_independent_review
+snowflake1234,aws3927,flipside crypto,not_recalled,0.006261048749860494,0.10409731063564354,,,,awaiting_independent_review
+snowflake1222,aws4138,flipside crypto,not_recalled,0.0053384500406986595,0.07208160415827362,,,,awaiting_independent_review
+databricks992,datarade1388,forager.ai,not_recalled,0.09153633397625659,0.17295987866881696,,,,awaiting_independent_review
+databricks959,datarade1223,forager.ai,not_recalled,0.1334838041313555,0.18603158829531868,,,,awaiting_independent_review
+databricks1708,datarade1388,forager.ai,not_recalled,0.19080269682157702,0.3586023949866637,,,,awaiting_independent_review
+aws647,datarade1016,foursquare,not_recalled,0.1474968366513697,0.26260998815629655,,,,awaiting_independent_review
+databricks491,databricks947,foursquare,not_recalled,0.103409159115441,0.8048580099460094,,,,awaiting_independent_review
+databricks491,datarade1033,foursquare,not_recalled,0.042979133913277436,0.20272139825564434,,,,awaiting_independent_review
+snowflake1523,datarade3203,fullcontact,not_recalled,0.03957878577722041,0.03163186877817783,,,,awaiting_independent_review
+snowflake1522,datarade3215,fullcontact,not_recalled,0.0,0.0770126390191051,,,,awaiting_independent_review
+snowflake1524,datarade3203,fullcontact,not_recalled,0.03893780420788151,0.034607289115591626,,,,awaiting_independent_review
+aws1880,aws4481,"gale, a cengage company",not_recalled,0.1498686268703748,0.04953062513594891,,,,awaiting_independent_review
+aws573,aws4006,"gale, a cengage company",not_recalled,0.12577498370041307,0.01725850803988298,,,,awaiting_independent_review
+aws573,aws4506,"gale, a cengage company",not_recalled,0.14215955510935227,0.04831815382280051,,,,awaiting_independent_review
+aws1002,aws3673,gapmaps,not_recalled,0.11377180667381213,0.44660042498175945,,,,awaiting_independent_review
+aws988,aws3246,gapmaps,not_recalled,0.14223337176688294,0.49128531357321176,,,,awaiting_independent_review
+aws947,aws3177,gapmaps,not_recalled,0.01002888367216409,0.06026879139740607,,,,awaiting_independent_review
+snowflake2573,datarade698,gener8 labs,not_recalled,0.00275604926404446,0.1601096051404628,,,,awaiting_independent_review
+snowflake2573,datarade862,gener8 labs,not_recalled,0.14085833959018929,0.2017614492507399,,,,awaiting_independent_review
+snowflake2574,datarade692,gener8 labs,not_recalled,0.0027703290355649197,0.09155738524886166,,,,awaiting_independent_review
+aws979,datarade19,geolocet,not_recalled,0.24146668368282923,0.10580032791983629,,,,awaiting_independent_review
+aws1003,datarade10,geolocet,not_recalled,0.1759068184866653,0.07991620754052946,,,,awaiting_independent_review
+aws1087,datarade27,geolocet,not_recalled,0.14868382701898056,0.06381831134926462,,,,awaiting_independent_review
+databricks1469,databricks1160,geolocet ltd,not_recalled,0.16424091293254886,0.2034590746401297,,,,awaiting_independent_review
+databricks137,databricks366,geolocet ltd,not_recalled,0.051717920315030246,0.01810202945649354,,,,awaiting_independent_review
+databricks1469,databricks1930,geolocet ltd,not_recalled,0.04610994521585609,0.012645359693825907,,,,awaiting_independent_review
+aws764,datarade2704,geolytica,not_recalled,0.0,0.0,,,,awaiting_independent_review
+aws763,datarade2721,geolytica,not_recalled,0.0,0.0056166704733105945,,,,awaiting_independent_review
+aws765,datarade2797,geolytica,not_recalled,0.0,0.01151260839688699,,,,awaiting_independent_review
+databricks347,datarade382,geopostcodes,not_recalled,0.08439467384863458,0.12441380828447747,,,,awaiting_independent_review
+databricks700,datarade469,geopostcodes,not_recalled,0.21950000568950623,0.3638924446083493,,,,awaiting_independent_review
+databricks499,datarade466,geopostcodes,not_recalled,0.1729035111357296,0.21860646455529514,,,,awaiting_independent_review
+databricks1302,datarade864,gist,not_recalled,0.17630113791120167,0.12862148743998544,,,,awaiting_independent_review
+databricks44,datarade856,gist,not_recalled,0.06487754194660238,0.0914257116480705,,,,awaiting_independent_review
+databricks1302,datarade857,gist,not_recalled,0.06718345342921556,0.08672109692012069,pending,Biodiversity 与 CSRD 数据范围差异明显,title,awaiting_independent_review
+snowflake1509,snowflake1513,goldfish ads,not_recalled,0.025684021849277643,0.5712055187460502,,,,awaiting_independent_review
+snowflake1505,snowflake1517,goldfish ads,not_recalled,0.016071568674125968,0.6376241803557742,,,,awaiting_independent_review
+snowflake1504,snowflake1511,goldfish ads,not_recalled,0.047501436408171956,0.5560700050101146,,,,awaiting_independent_review
+databricks1326,snowflake97,gravy analytics,not_recalled,0.0,0.0131099922354176,,,,awaiting_independent_review
+databricks1107,snowflake97,gravy analytics,not_recalled,0.0,0.029523392473243443,conflict,位置数据与隐私技术产品对象不同,title,awaiting_independent_review
+databricks13,snowflake97,gravy analytics,not_recalled,0.0,0.026958475849602766,,,,awaiting_independent_review
+databricks1532,datarade1385,grepsr,not_recalled,0.08280646474306382,0.014222623859227118,,,,awaiting_independent_review
+databricks819,datarade2959,grepsr,not_recalled,0.06957610311845729,0.049139013686488375,,,,awaiting_independent_review
+databricks76,datarade1032,grepsr,not_recalled,0.04812836341786069,0.02673739275307117,,,,awaiting_independent_review
+snowflake393,datarade4337,hg insights,not_recalled,0.0,0.055634343349221384,,,,awaiting_independent_review
+snowflake393,datarade3541,hg insights,not_recalled,0.0,0.07846387783349373,,,,awaiting_independent_review
+snowflake393,datarade3540,hg insights,not_recalled,0.0,0.07520937585277496,,,,awaiting_independent_review
+databricks229,datarade816,hithorizons,not_recalled,0.07357769840935564,0.1580258979365592,,,,awaiting_independent_review
+databricks1216,datarade771,hithorizons,not_recalled,0.24079595385059024,0.17620893079197206,,,,awaiting_independent_review
+databricks229,datarade849,hithorizons,not_recalled,0.11435161626785123,0.17980953182493137,,,,awaiting_independent_review
+aws220,aws3767,idealratings inc,not_recalled,0.08655244869021078,0.6528848193172061,,,,awaiting_independent_review
+aws220,aws3754,idealratings inc,not_recalled,0.12551411467500134,0.3675802916203517,,,,awaiting_independent_review
+aws2313,aws4737,imdb,not_recalled,0.06287250182819341,0.22001402699172698,,,,awaiting_independent_review
+aws2313,aws2909,imdb,not_recalled,0.07253210170461295,0.18837859853442265,,,,awaiting_independent_review
+aws2441,aws2909,imdb,not_recalled,0.10508389437736426,0.7555635149353663,,,,awaiting_independent_review
+databricks393,datarade473,immobiliare.it insights,not_recalled,0.33786970407151395,0.2504213976560119,,,,awaiting_independent_review
+databricks1618,datarade473,immobiliare.it insights,not_recalled,0.32926889555432565,0.2538037047305127,,,,awaiting_independent_review
+databricks1071,datarade485,immobiliare.it insights,not_recalled,0.2263237893942726,0.3228398052475712,,,,awaiting_independent_review
+aws231,aws3750,inca digital,not_recalled,0.20004889613400434,0.4990652859314307,,,,awaiting_independent_review
+aws212,aws3769,inca digital,not_recalled,0.0430421948319386,0.07270177541405927,,,,awaiting_independent_review
+aws223,aws3761,inca digital,not_recalled,0.0,0.08579234309432482,,,,awaiting_independent_review
+aws318,datarade4119,index one,not_recalled,0.2087871388129734,0.17673099473741105,,,,awaiting_independent_review
+databricks1284,datarade1359,infotrie,not_recalled,0.24415093420126402,0.09381995861377973,,,,awaiting_independent_review
+databricks1080,datarade1380,infotrie,not_recalled,0.08196782390572316,0.11516377850983218,,,,awaiting_independent_review
+databricks1973,datarade1361,infotrie,not_recalled,0.05669688065008877,0.01404214853739404,,,,awaiting_independent_review
+snowflake463,datarade3644,inmarket,not_recalled,0.0,0.05204926491719833,,,,awaiting_independent_review
+snowflake464,databricks1968,inmarket,not_recalled,0.0,0.1381909562301125,,,,awaiting_independent_review
+snowflake466,databricks350,inmarket,not_recalled,0.0,0.13875579249066963,,,,awaiting_independent_review
+aws638,datarade1355,intellizence,not_recalled,0.10534839266086081,0.15210444134740722,,,,awaiting_independent_review
+aws341,datarade3685,intellizence,not_recalled,0.0780515320613462,0.28476838062215626,,,,awaiting_independent_review
+aws417,datarade1355,intellizence,not_recalled,0.0768655676991684,0.08771495707229988,,,,awaiting_independent_review
+aws452,datarade2747,intrinio,not_recalled,0.0,0.09957113786799392,,,,awaiting_independent_review
+aws452,datarade2746,intrinio,not_recalled,0.0029176940671157663,0.008741569291114892,,,,awaiting_independent_review
+databricks1092,datarade2057,intuizi,not_recalled,0.051765987934605635,0.47890233215106864,,,,awaiting_independent_review
+databricks556,datarade2058,intuizi,not_recalled,0.22599186583202444,0.3041989834944435,,,,awaiting_independent_review
+databricks1092,datarade493,intuizi,not_recalled,0.05180188764239313,0.6460158606213613,,,,awaiting_independent_review
+aws345,aws3943,investics data services,not_recalled,0.38825035035342903,0.23187500578252165,,,,awaiting_independent_review
+aws345,aws4075,investics data services,not_recalled,0.3160869017990024,0.07767994546718165,,,,awaiting_independent_review
+aws345,aws4127,investics data services,not_recalled,0.352804304473425,0.22766135807313054,,,,awaiting_independent_review
+databricks300,datarade4040,ipinfo,not_recalled,0.24172628726997625,0.25323808046159,,,,awaiting_independent_review
+databricks271,snowflake252,ipinfo,not_recalled,0.17739087593466107,0.17064692678346965,,,,awaiting_independent_review
+snowflake256,datarade4036,ipinfo,not_recalled,0.1778566528165995,0.21067000342704303,,,,awaiting_independent_review
+aws257,aws3788,iq banker,not_recalled,0.0,0.14346437061743705,,,,awaiting_independent_review
+snowflake174,databricks1136,iqvia,not_recalled,0.18974416608998465,0.07306393074412419,,,,awaiting_independent_review
+snowflake175,databricks519,iqvia,not_recalled,0.14499372321438614,0.07214085563947652,,,,awaiting_independent_review
+snowflake174,databricks1966,iqvia,not_recalled,0.1847276889094682,0.639350981302125,,,,awaiting_independent_review
+aws1234,datarade950,irys,not_recalled,0.09942007547975505,0.019278046909159633,,,,awaiting_independent_review
+aws1234,datarade2464,irys,not_recalled,0.08648684711185749,0.019798879613257773,,,,awaiting_independent_review
+aws1234,datarade947,irys,not_recalled,0.09938452720084491,0.01927162700599145,,,,awaiting_independent_review
+snowflake2137,datarade4049,iss esg,not_recalled,0.008156322610918249,0.037832710291387225,,,,awaiting_independent_review
+snowflake2137,datarade4062,iss esg,not_recalled,0.0,0.01975166319300812,,,,awaiting_independent_review
+snowflake2145,datarade4099,iss esg,not_recalled,0.0,0.0614865024710496,,,,awaiting_independent_review
+aws1357,aws4813,john snow labs,not_recalled,0.0,0.21079081439140473,,,,awaiting_independent_review
+aws1368,aws4813,john snow labs,not_recalled,0.0,0.0840872633412371,,,,awaiting_independent_review
+databricks724,aws4813,john snow labs,not_recalled,0.0,0.012602779085948982,,,,awaiting_independent_review
+snowflake2065,datarade3515,kaiko,not_recalled,0.0,0.07937185781335883,,,,awaiting_independent_review
+snowflake2065,datarade3513,kaiko,not_recalled,0.0,0.07973999180800541,,,,awaiting_independent_review
+snowflake2065,datarade3525,kaiko,not_recalled,0.0,0.14245454727519974,,,,awaiting_independent_review
+aws1915,aws4512,kaspr datahaus,not_recalled,0.19514437292830977,0.4738613283235311,,,,awaiting_independent_review
+snowflake573,snowflake576,kaspr datahaus,not_recalled,0.21621142586109426,0.5675707178834586,,,,awaiting_independent_review
+snowflake573,aws4512,kaspr datahaus,not_recalled,0.21952158938155492,0.5132808161552499,,,,awaiting_independent_review
+databricks593,databricks1422,kaze consulting,not_recalled,0.07324112135659792,0.17727021310827862,,,,awaiting_independent_review
+databricks1705,datarade2499,lead for business,not_recalled,0.0,0.022108078409506817,,,,awaiting_independent_review
+databricks1420,datarade644,lead for business,not_recalled,0.0,0.009019757997639887,,,,awaiting_independent_review
+databricks1705,datarade1460,lead for business,not_recalled,0.0,0.03478030893526528,,,,awaiting_independent_review
+databricks367,aws4525,lexisnexis,not_recalled,0.0,0.016065160109696296,,,,awaiting_independent_review
+databricks367,aws4581,lexisnexis,not_recalled,0.0,0.013072930973616937,,,,awaiting_independent_review
+aws1949,aws4345,lightcast europe,not_recalled,0.15063868850314235,0.7154717868798731,,,,awaiting_independent_review
+aws1876,aws4378,lightcast europe,not_recalled,0.16589808931700656,0.6793793707274309,,,,awaiting_independent_review
+aws1927,aws4345,lightcast europe,not_recalled,0.14984379981933768,0.7173861258367986,,,,awaiting_independent_review
+aws982,aws3391,likefolio,not_recalled,0.1195433150424285,0.6026731463556404,,,,awaiting_independent_review
+aws1073,aws3659,likefolio,not_recalled,0.0,0.23146950444612513,,,,awaiting_independent_review
+aws1073,aws3141,likefolio,not_recalled,0.0690266162599676,0.23246130834823758,,,,awaiting_independent_review
+snowflake2044,databricks1675,linkup,not_recalled,0.17644761320199737,0.27196968580492953,,,,awaiting_independent_review
+snowflake2045,databricks1675,linkup,not_recalled,0.007555261627422033,0.08512589979037606,,,,awaiting_independent_review
+snowflake1617,databricks1868,live data technologies,not_recalled,0.1638245076620782,0.25104524809782225,,,,awaiting_independent_review
+snowflake1520,aws2926,liveramp,not_recalled,0.11323863494715158,0.4061880335930519,,,,awaiting_independent_review
+databricks1913,aws2926,liveramp,not_recalled,0.24842294193216344,0.15551432756929787,,,,awaiting_independent_review
+snowflake1520,aws2921,liveramp,not_recalled,0.3081884436612888,0.1653989133423539,,,,awaiting_independent_review
+aws247,datarade1878,lobbyingdata.com,not_recalled,0.16549150423504055,0.6867699531432729,,,,awaiting_independent_review
+aws247,datarade161,lobbyingdata.com,not_recalled,0.19041662452244426,0.3279836147001946,,,,awaiting_independent_review
+aws404,datarade161,lobbyingdata.com,not_recalled,0.10371343909220081,0.31890463905563804,,,,awaiting_independent_review
+snowflake1875,databricks1496,london energy brokers association (leba),not_recalled,0.09286696332919997,0.03633808519634486,,,,awaiting_independent_review
+snowflake1880,databricks118,london energy brokers association (leba),not_recalled,0.43473501892705696,0.14857718343479623,,,,awaiting_independent_review
+snowflake1880,databricks1568,london energy brokers association (leba),not_recalled,0.38341714902479407,0.1669069852946246,,,,awaiting_independent_review
+snowflake2325,databricks179,lseg,not_recalled,0.0,0.030655302316552762,,,,awaiting_independent_review
+aws379,databricks179,lseg,not_recalled,0.0,0.013058029893606608,,,,awaiting_independent_review
+snowflake2335,databricks179,lseg,not_recalled,0.0,0.015005083236997726,,,,awaiting_independent_review
+aws2416,aws4749,luminate film & tv,not_recalled,0.10628680114022089,0.1197613572276389,,,,awaiting_independent_review
+aws2416,aws4733,luminate film & tv,not_recalled,0.11273260589664898,0.1224843422762731,,,,awaiting_independent_review
+aws2401,aws4749,luminate film & tv,not_recalled,0.10596611089161656,0.05526226198958917,,,,awaiting_independent_review
+snowflake1211,snowflake1214,mapbox,not_recalled,0.0,0.04943650422825557,,,,awaiting_independent_review
+snowflake1213,snowflake1214,mapbox,not_recalled,0.0,0.09611661437581598,,,,awaiting_independent_review
+aws964,snowflake1214,mapbox,not_recalled,0.1447841195997512,0.08514117431513096,,,,awaiting_independent_review
+databricks1630,datarade2602,market inside data,not_recalled,0.16459164039954624,0.21459561466958554,,,,awaiting_independent_review
+databricks1641,datarade409,market inside data,not_recalled,0.0579107015709007,0.17379027834545238,,,,awaiting_independent_review
+databricks1630,datarade1276,market inside data,not_recalled,0.14772640925017944,0.7199984577850153,,,,awaiting_independent_review
+snowflake1420,snowflake1421,marketcheck.com,not_recalled,0.06321188561773973,0.07249853112689567,,,,awaiting_independent_review
+databricks1205,datarade1181,measurable ai,not_recalled,0.056124345022190325,0.15638420754930282,,,,awaiting_independent_review
+databricks1763,datarade1163,measurable ai,not_recalled,0.14640698443679373,0.6126185451009297,,,,awaiting_independent_review
+databricks190,datarade1574,measurable ai,not_recalled,0.11350472964771954,0.14178567838124842,,,,awaiting_independent_review
+aws1392,aws4846,medisafe inc.,not_recalled,0.0,0.35295680248721806,,,,awaiting_independent_review
+aws1392,aws4834,medisafe inc.,not_recalled,0.0,0.4593036432353767,,,,awaiting_independent_review
+aws1392,aws4835,medisafe inc.,not_recalled,0.0,0.2697284885166774,,,,awaiting_independent_review
+aws506,aws4802,meltwater,not_recalled,0.035612820370768995,0.211185548625926,,,,awaiting_independent_review
+aws504,aws4802,meltwater,not_recalled,0.0322452101549442,0.21137353595607833,,,,awaiting_independent_review
+aws393,aws4915,meltwater,not_recalled,0.03403060729801748,0.2770372172255701,,,,awaiting_independent_review
+snowflake1133,aws4440,mineralanswers.com,not_recalled,0.245902645864156,0.07502570797107701,,,,awaiting_independent_review
+snowflake1132,aws4208,mineralanswers.com,not_recalled,0.30063541512603786,0.3329055891664469,,,,awaiting_independent_review
+snowflake1132,aws4290,mineralanswers.com,not_recalled,0.3000954629158221,0.32650857334069433,,,,awaiting_independent_review
+aws314,aws3920,mnai,not_recalled,0.15677963884980406,0.09192309690154653,,,,awaiting_independent_review
+aws389,aws3938,mnai,not_recalled,0.09507560838194697,0.05406427744649217,,,,awaiting_independent_review
+aws480,aws3961,mnai,not_recalled,0.04676963415850795,0.16941150671667954,,,,awaiting_independent_review
+snowflake54,aws3311,nexar inc.,not_recalled,0.0,0.10381038382980737,,,,awaiting_independent_review
+snowflake54,aws3342,nexar inc.,not_recalled,0.0,0.16563640779904984,,,,awaiting_independent_review
+aws1181,aws3342,nexar inc.,not_recalled,0.1528785109035428,0.44977218172067146,,,,awaiting_independent_review
+databricks258,datarade990,nexdata,not_recalled,0.06013248931348927,0.06814918478190134,,,,awaiting_independent_review
+databricks850,datarade997,nexdata,not_recalled,0.032639135708997534,0.08905679555708532,,,,awaiting_independent_review
+databricks504,datarade990,nexdata,not_recalled,0.07669967326444019,0.17181437108408715,,,,awaiting_independent_review
+snowflake878,snowflake860,nimbus intelligence,not_recalled,0.25981211845027885,0.2814949860006642,,,,awaiting_independent_review
+snowflake878,snowflake877,nimbus intelligence,not_recalled,0.2598121184502789,0.2814949860006642,,,,awaiting_independent_review
+snowflake874,snowflake869,nimbus intelligence,not_recalled,0.0,0.001397470110359018,,,,awaiting_independent_review
+snowflake1685,snowflake1684,nseit us inc,not_recalled,0.0,0.27838206219366457,,,,awaiting_independent_review
+snowflake1686,snowflake1684,nseit us inc,not_recalled,0.0,0.10034984390544817,,,,awaiting_independent_review
+snowflake1867,datarade1265,oan,not_recalled,0.09907922268947081,0.6155244594808857,,,,awaiting_independent_review
+snowflake1867,datarade1308,oan,not_recalled,0.09536511607487892,0.60565029138982,,,,awaiting_independent_review
+snowflake1867,datarade1309,oan,not_recalled,0.14221181255441542,0.11036020743704607,,,,awaiting_independent_review
+aws447,databricks1187,olaptrader,not_recalled,0.05941052826418592,0.09136427914288252,,,,awaiting_independent_review
+aws606,databricks1187,olaptrader,not_recalled,0.31145873351452386,0.16478179970557696,,,,awaiting_independent_review
+aws434,aws4057,olaptrader,not_recalled,0.07276484063931142,0.16735833784715695,,,,awaiting_independent_review
+databricks1329,datarade1236,olery,not_recalled,0.007101294641848742,0.052199302805240815,,,,awaiting_independent_review
+databricks1134,datarade1236,olery,not_recalled,0.007021015773116584,0.050440692587833694,,,,awaiting_independent_review
+databricks1110,datarade1490,olery,not_recalled,0.20250916005083344,0.09176393448718821,,,,awaiting_independent_review
+snowflake534,snowflake532,omnata,not_recalled,0.12374075809738655,0.48915264287654403,,,,awaiting_independent_review
+snowflake534,snowflake552,omnata,not_recalled,0.20690203749059763,0.33593187616065273,,,,awaiting_independent_review
+databricks412,datarade384,openweb ninja,not_recalled,0.11527978189279431,0.12702704700044126,,,,awaiting_independent_review
+databricks704,datarade489,openweb ninja,not_recalled,0.161789361978777,0.17471986067682524,,,,awaiting_independent_review
+databricks1479,datarade489,openweb ninja,not_recalled,0.11696148101840845,0.14409016112467185,,,,awaiting_independent_review
+databricks1800,datarade709,opoint,not_recalled,0.15152134686791663,0.172370726455879,,,,awaiting_independent_review
+databricks1863,datarade661,opoint,not_recalled,0.048972004833732964,0.22821805349673813,,,,awaiting_independent_review
+databricks785,datarade709,opoint,not_recalled,0.08912265300186867,0.1767874383579093,,,,awaiting_independent_review
+snowflake578,databricks1502,outra,not_recalled,0.0,0.11354619993793112,,,,awaiting_independent_review
+snowflake577,databricks1502,outra,not_recalled,0.0,0.14058324242351444,,,,awaiting_independent_review
+aws1399,aws4848,ovation.io,not_recalled,0.08970435665262576,0.09620683390467895,,,,awaiting_independent_review
+aws1382,aws4848,ovation.io,not_recalled,0.09400999839231561,0.07179042821954704,,,,awaiting_independent_review
+aws1382,aws4841,ovation.io,not_recalled,0.09625391623348772,0.07305907378231699,,,,awaiting_independent_review
+snowflake888,datarade383,oxari,not_recalled,0.2931292604187438,0.45500460842571,,,,awaiting_independent_review
+databricks1527,datarade459,oxari,not_recalled,0.07633808756043199,0.05792960327977769,,,,awaiting_independent_review
+databricks328,datarade964,oxari,not_recalled,0.053056343115160956,0.037759899909863656,,,,awaiting_independent_review
+snowflake374,datarade1240,oxylabs,not_recalled,0.0,0.0056935338600161015,conflict,电商产品与招聘岗位对象冲突,title,awaiting_independent_review
+snowflake374,datarade1237,oxylabs,not_recalled,0.07077534809560454,0.04631298374096548,,,,awaiting_independent_review
+snowflake374,datarade1241,oxylabs,not_recalled,0.4062893313754594,0.17976691506948947,,,,awaiting_independent_review
+snowflake500,datarade3169,people data labs,not_recalled,0.009638396537451197,0.11785466519332201,,,,awaiting_independent_review
+snowflake503,datarade4230,people data labs,not_recalled,0.0,0.21627147985890155,,,,awaiting_independent_review
+snowflake500,snowflake502,people data labs,not_recalled,0.0,0.04500204548088935,,,,awaiting_independent_review
+aws2852,datarade2023,pixta ai,not_recalled,0.03053736761098407,0.5679168696748705,,,,awaiting_independent_review
+aws985,datarade2092,pixta ai,not_recalled,0.09601740637691132,0.6870233063122282,,,,awaiting_independent_review
+aws1820,datarade2031,pixta ai,not_recalled,0.01241739417180807,0.507537587051752,,,,awaiting_independent_review
+databricks1539,datarade980,plugindata,not_recalled,0.004036635841617594,0.028284671863969657,,,,awaiting_independent_review
+databricks1539,datarade982,plugindata,not_recalled,0.06287440882735582,0.0544554314798815,,,,awaiting_independent_review
+databricks1539,datarade96,plugindata,not_recalled,0.37842957748630796,0.16794956667706512,,,,awaiting_independent_review
+databricks615,datarade510,point topic,not_recalled,0.32590574290959046,0.16650731857391893,,,,awaiting_independent_review
+databricks1018,datarade510,point topic,not_recalled,0.32433470518303215,0.15306945955926016,,,,awaiting_independent_review
+databricks1801,datarade509,point topic,not_recalled,0.3966938690508049,0.23842491952909614,,,,awaiting_independent_review
+aws123,aws2928,polar-data,not_recalled,0.34717857449677675,0.1105532286596231,,,,awaiting_independent_review
+aws124,aws2928,polar-data,not_recalled,0.3448089663572073,0.10849242420592206,,,,awaiting_independent_review
+aws123,aws2931,polar-data,not_recalled,0.037564163121031155,0.07633628860358038,,,,awaiting_independent_review
+aws276,aws4652,porch group media fka v12 data,not_recalled,0.20864376761654282,0.01963780257518037,,,,awaiting_independent_review
+aws276,aws4144,porch group media fka v12 data,not_recalled,0.5126070786599088,0.031107280609977,,,,awaiting_independent_review
+aws276,aws4559,porch group media fka v12 data,not_recalled,0.20868692394667696,0.018648755924949155,,,,awaiting_independent_review
+snowflake1088,databricks1389,precisely,not_recalled,0.03999931649170067,0.028060700385144653,,,,awaiting_independent_review
+snowflake1104,databricks209,precisely,not_recalled,0.05194363610021424,0.017664346586289594,,,,awaiting_independent_review
+snowflake1085,databricks209,precisely,not_recalled,0.04275514373646749,0.1242862285966494,,,,awaiting_independent_review
+snowflake385,datarade1334,predicthq,not_recalled,0.15353238692203394,0.3607673557156741,,,,awaiting_independent_review
+aws663,databricks1646,predicthq,not_recalled,0.3289376709774331,0.16488960054128696,,,,awaiting_independent_review
+aws662,datarade1342,predicthq,not_recalled,0.04400705195504454,0.08704282741720863,,,,awaiting_independent_review
+databricks508,datarade1751,predik data-driven,not_recalled,0.04664317682570257,0.051877603215420814,,,,awaiting_independent_review
+databricks1341,datarade2507,predik data-driven,not_recalled,0.003388153952138295,0.03248040682976742,,,,awaiting_independent_review
+databricks1341,datarade1037,predik data-driven,not_recalled,0.00789201548222985,0.028184684541274662,,,,awaiting_independent_review
+databricks267,datarade908,promptcloud,not_recalled,0.0,0.03794478374965074,,,,awaiting_independent_review
+databricks1645,datarade965,promptcloud,not_recalled,0.009027313108936065,0.03461090075409032,,,,awaiting_independent_review
+databricks1392,datarade1006,promptcloud,not_recalled,0.12125391467758505,0.25795588509533957,,,,awaiting_independent_review
+aws473,aws3578,prosper insights & analytics,not_recalled,0.0,0.10449663476121913,,,,awaiting_independent_review
+aws473,aws4772,prosper insights & analytics,not_recalled,0.0,0.10760140829456223,,,,awaiting_independent_review
+aws473,aws4177,prosper insights & analytics,not_recalled,0.02392138644101691,0.09958283320607475,,,,awaiting_independent_review
+snowflake2040,datarade4342,ravenpack,not_recalled,0.23041771626759008,0.17415648833802755,,,,awaiting_independent_review
+snowflake2042,datarade4342,ravenpack,not_recalled,0.15266432207581335,0.1603385924746565,pending,Transcripts 与综合新闻事件数据集关系不明,title,awaiting_independent_review
+snowflake2041,datarade4342,ravenpack,not_recalled,0.17336056822624793,0.06425688121044457,,,,awaiting_independent_review
+aws82,snowflake2186,rearc,not_recalled,0.0,0.012023495891257159,,,,awaiting_independent_review
+aws650,aws3726,rearc,not_recalled,0.0,0.036591377861145996,,,,awaiting_independent_review
+aws42,aws4452,rearc,not_recalled,0.0,0.018993664985575913,,,,awaiting_independent_review
+databricks113,datarade414,redmob,not_recalled,0.4977850352619665,0.06442748565537458,,,,awaiting_independent_review
+databricks1044,datarade412,redmob,not_recalled,0.24568662336144467,0.02223311714852431,,,,awaiting_independent_review
+databricks2003,datarade413,redmob,not_recalled,0.05699626004334092,0.020022340080937482,,,,awaiting_independent_review
+aws1907,aws3442,refdb,not_recalled,0.0,0.001353512721847411,,,,awaiting_independent_review
+aws1801,aws3168,refdb,not_recalled,0.017192442267541807,0.008203603449760172,,,,awaiting_independent_review
+aws1801,aws3831,refdb,not_recalled,0.020046094622177414,0.04435342970176559,,,,awaiting_independent_review
+aws2254,aws2999,relevantdata,not_recalled,0.0,0.29337029619350047,,,,awaiting_independent_review
+aws2254,aws2994,relevantdata,not_recalled,0.0,0.3085454916742437,,,,awaiting_independent_review
+aws754,aws3008,relevantdata,not_recalled,0.0,0.27833675051802625,,,,awaiting_independent_review
+databricks1533,datarade460,reomnify,not_recalled,0.057055384629213564,0.07289097107291216,,,,awaiting_independent_review
+databricks1245,datarade3742,reomnify,not_recalled,0.04917060747776936,0.0328045175851379,,,,awaiting_independent_review
+databricks598,datarade3740,reomnify,not_recalled,0.06693502605087522,0.07405552052597188,,,,awaiting_independent_review
+snowflake1810,datarade3302,rimes technologies,not_recalled,0.10673660873658936,0.11621703165164378,,,,awaiting_independent_review
+snowflake1808,datarade3302,rimes technologies,not_recalled,0.21909827640652038,0.4848559962305976,,,,awaiting_independent_review
+snowflake1810,datarade3303,rimes technologies,not_recalled,0.10379454159665928,0.11267018916274338,,,,awaiting_independent_review
+aws2565,datarade3806,rootmetrics,not_recalled,0.24476317476683287,0.11055825049669141,,,,awaiting_independent_review
+snowflake963,datarade4277,royaltystat,not_recalled,0.0,0.4191999351301426,,,,awaiting_independent_review
+snowflake150,snowflake153,rsg media,not_recalled,0.06319815440154396,0.4770358240129698,,,,awaiting_independent_review
+snowflake151,snowflake153,rsg media,not_recalled,0.0,0.383358563951523,,,,awaiting_independent_review
+snowflake152,snowflake153,rsg media,not_recalled,0.16843720637775483,0.6280019887780979,,,,awaiting_independent_review
+snowflake1960,databricks312,s&p global commodity insights,not_recalled,0.0,0.028410612108721946,,,,awaiting_independent_review
+aws382,databricks248,s&p global commodity insights,not_recalled,0.0,0.01768676293352668,,,,awaiting_independent_review
+aws382,databricks291,s&p global commodity insights,not_recalled,0.14462065225925033,0.025732052447168297,,,,awaiting_independent_review
+snowflake1038,databricks326,s&p global market intelligence,not_recalled,0.0,0.012509605472586704,,,,awaiting_independent_review
+snowflake1030,databricks326,s&p global market intelligence,not_recalled,0.0,0.007685871079889986,,,,awaiting_independent_review
+snowflake995,databricks326,s&p global market intelligence,not_recalled,0.0,0.00933174637626027,,,,awaiting_independent_review
+snowflake1560,snowflake1562,s3 partners llc,not_recalled,0.155465237998877,0.46799833554389403,,,,awaiting_independent_review
+snowflake45,aws3329,safegraph,not_recalled,0.0,0.1403142694797264,,,,awaiting_independent_review
+snowflake35,datarade1791,safegraph,not_recalled,0.09340070005280572,0.2058729638533762,,,,awaiting_independent_review
+snowflake42,datarade1792,safegraph,not_recalled,0.04270959267559659,0.2855798974217498,,,,awaiting_independent_review
+databricks554,datarade1609,salutary data,not_recalled,0.08333020882780427,0.8183374416089871,,,,awaiting_independent_review
+databricks1959,datarade1604,salutary data,not_recalled,0.09814295687057281,0.14951508881950515,,,,awaiting_independent_review
+databricks1137,datarade1606,salutary data,not_recalled,0.09253129622399177,0.8010619848368075,,,,awaiting_independent_review
+databricks160,datarade689,scorri,not_recalled,0.10554598914419426,0.8018841304275528,,,,awaiting_independent_review
+databricks477,datarade465,scorri,not_recalled,0.18463161605074793,0.057681560087285005,,,,awaiting_independent_review
+databricks1210,datarade635,scorri,not_recalled,0.05614967269076945,0.7695748732539177,,,,awaiting_independent_review
+databricks233,datarade2078,seller directories,not_recalled,0.0664917530727645,0.488305598479791,,,,awaiting_independent_review
+databricks398,datarade2087,seller directories,not_recalled,0.2593149740741468,0.42785800460960616,,,,awaiting_independent_review
+databricks398,datarade1955,seller directories,not_recalled,0.2770299555915797,0.4724753722325792,,,,awaiting_independent_review
+snowflake926,datarade4043,sentifi,not_recalled,0.27857058445124344,0.23475875984289932,,,,awaiting_independent_review
+snowflake927,datarade4042,sentifi,not_recalled,0.2775714255088537,0.14854947265888052,,,,awaiting_independent_review
+snowflake927,datarade4080,sentifi,not_recalled,0.3334231636691477,0.23415051719788615,,,,awaiting_independent_review
+snowflake1905,databricks1070,serif health,not_recalled,0.20216760972213438,0.36709393284017006,,,,awaiting_independent_review
+snowflake1903,databricks1070,serif health,not_recalled,0.1392805909016727,0.3195742613423662,,,,awaiting_independent_review
+snowflake1904,databricks1517,serif health,not_recalled,0.15291555083446087,0.36361262625050494,,,,awaiting_independent_review
+databricks1383,datarade3452,serpstat,not_recalled,0.050171253288287025,0.056757314610742064,,,,awaiting_independent_review
+databricks1606,datarade663,serpstat,not_recalled,0.06612468716980907,0.07853470153956613,,,,awaiting_independent_review
+databricks476,datarade1465,serpstat,not_recalled,0.15222971884542916,0.1066117303695388,,,,awaiting_independent_review
+snowflake2247,snowflake2245,sfr analytics,not_recalled,0.325140130632849,0.16559600527370938,,,,awaiting_independent_review
+snowflake2247,snowflake2246,sfr analytics,not_recalled,0.0,0.05383278072096953,,,,awaiting_independent_review
+snowflake2247,snowflake2244,sfr analytics,not_recalled,0.3527188562513001,0.17889230258476332,,,,awaiting_independent_review
+snowflake64,databricks1696,sharethis,not_recalled,0.00764950292995773,0.08280094040787916,,,,awaiting_independent_review
+snowflake66,databricks1696,sharethis,not_recalled,0.006505428353718138,0.040427014381986544,,,,awaiting_independent_review
+snowflake1433,databricks1696,sharethis,not_recalled,0.0,0.07201582827066531,,,,awaiting_independent_review
+snowflake885,datarade3459,sigwatch,not_recalled,0.0784863294194281,0.1553513720990269,,,,awaiting_independent_review
+snowflake885,datarade3461,sigwatch,not_recalled,0.09065502360258981,0.15332828277594504,,,,awaiting_independent_review
+snowflake885,datarade3547,sigwatch,not_recalled,0.09072648644205926,0.15814097855360493,,,,awaiting_independent_review
+aws152,aws3743,smart data,not_recalled,0.05264634466192938,0.8351464191899429,,,,awaiting_independent_review
+aws150,aws3743,smart data,not_recalled,0.05192212975208257,0.8399876025897224,,,,awaiting_independent_review
+aws151,aws3743,smart data,not_recalled,0.0,0.5232007165813619,,,,awaiting_independent_review
+databricks485,datarade879,smart insider,not_recalled,0.04010340451065541,0.24667726710262985,,,,awaiting_independent_review
+databricks1062,datarade683,smart insider,not_recalled,0.12633594977375906,0.302664754466926,,,,awaiting_independent_review
+databricks485,datarade684,smart insider,not_recalled,0.03429356156898861,0.30481712454644155,,,,awaiting_independent_review
+aws340,databricks809,smarte inc,not_recalled,0.0,0.10343559615128552,,,,awaiting_independent_review
+snowflake2496,databricks809,smarte inc,not_recalled,0.14354253443962692,0.15798019094493962,,,,awaiting_independent_review
+snowflake944,datarade3378,social market analytics,not_recalled,0.22548370767162013,0.32926320448264945,,,,awaiting_independent_review
+databricks735,datarade94,socialsift,not_recalled,0.11225254886225178,0.033768332695986523,,,,awaiting_independent_review
+databricks1466,datarade798,socialsift,not_recalled,0.09255182744712019,0.1654152037765938,,,,awaiting_independent_review
+databricks649,datarade1162,socialsift,not_recalled,0.048031582188195206,0.023314934788159124,,,,awaiting_independent_review
+databricks1508,datarade1137,solution publishing,not_recalled,0.002499073576990797,0.0229479407852678,,,,awaiting_independent_review
+databricks1262,datarade715,solution publishing,not_recalled,0.1220434256584511,0.0774333719449106,,,,awaiting_independent_review
+databricks1837,datarade801,solution publishing,not_recalled,0.15869842448292787,0.09280377032668516,,,,awaiting_independent_review
+snowflake628,snowflake631,sonra,not_recalled,0.0,0.016235782764400106,,,,awaiting_independent_review
+snowflake632,snowflake633,sonra,not_recalled,0.0,0.0021936951929091664,,,,awaiting_independent_review
+snowflake626,snowflake633,sonra,not_recalled,0.0,0.006870873410584669,,,,awaiting_independent_review
+snowflake1449,snowflake1462,"specialists marketing services, inc.",not_recalled,0.09763553132460602,0.153517596199912,,,,awaiting_independent_review
+snowflake1455,snowflake1461,"specialists marketing services, inc.",not_recalled,0.10060733975884902,0.11490068050298857,,,,awaiting_independent_review
+snowflake1454,snowflake1463,"specialists marketing services, inc.",not_recalled,0.1112080820529236,0.12255017327280496,,,,awaiting_independent_review
+snowflake2343,datarade2835,speedeon data,not_recalled,0.12143066074034692,0.5075542250153049,,,,awaiting_independent_review
+snowflake2346,datarade2833,speedeon data,not_recalled,0.0,0.0187959851318111,,,,awaiting_independent_review
+snowflake2347,datarade2835,speedeon data,not_recalled,0.14852803893905905,0.05593382644580953,,,,awaiting_independent_review
+snowflake1541,snowflake1540,sports innovation lab,not_recalled,0.0,0.13728268358945844,,,,awaiting_independent_review
+snowflake1541,databricks1476,sports innovation lab,not_recalled,0.22599410117602742,0.2705349236090417,,,,awaiting_independent_review
+snowflake1539,databricks1403,sports innovation lab,not_recalled,0.25252574307110337,0.26584251173177703,,,,awaiting_independent_review
+databricks1936,datarade3247,stirista,not_recalled,0.26358773023956783,0.48750026582836786,,,,awaiting_independent_review
+databricks1936,datarade1718,stirista,not_recalled,0.08368076273334106,0.19310808217223396,,,,awaiting_independent_review
+databricks587,datarade1718,stirista,not_recalled,0.18598817530589928,0.1445018963930767,,,,awaiting_independent_review
+databricks314,datarade1087,tagx,not_recalled,0.009761633330953454,0.017211555262254263,,,,awaiting_independent_review
+databricks515,datarade1025,tagx,not_recalled,0.0,0.008075581767265933,,,,awaiting_independent_review
+databricks314,datarade2316,tagx,not_recalled,0.005565161623383171,0.010504872848442088,,,,awaiting_independent_review
+aws511,databricks1873,taiwan economic journal,not_recalled,0.06284599112539635,0.012358962658986061,,,,awaiting_independent_review
+aws390,databricks1873,taiwan economic journal,not_recalled,0.10402111970340627,0.10002281302425302,,,,awaiting_independent_review
+aws511,databricks1715,taiwan economic journal,not_recalled,0.298404166483864,0.057015992059834084,,,,awaiting_independent_review
+databricks824,aws3745,techsalerator,not_recalled,0.016271605803146644,0.03830987811365901,,,,awaiting_independent_review
+aws189,datarade2667,techsalerator,not_recalled,0.006322098891150788,0.010414212116502253,,,,awaiting_independent_review
+aws209,datarade3055,techsalerator,not_recalled,0.008477893717036113,0.007974929306625125,,,,awaiting_independent_review
+aws1947,aws4258,teralytic,not_recalled,0.0,0.03467929115287467,,,,awaiting_independent_review
+aws1803,aws4258,teralytic,not_recalled,0.0,0.03632264938503026,,,,awaiting_independent_review
+aws1878,aws4258,teralytic,not_recalled,0.0,0.033441747388972015,,,,awaiting_independent_review
+databricks52,datarade411,the data group,not_recalled,0.08261473976696214,0.08090856844753751,,,,awaiting_independent_review
+databricks1468,datarade423,the data group,not_recalled,0.003794837315886318,0.05495462903235472,,,,awaiting_independent_review
+databricks805,datarade400,the data group,not_recalled,0.08270642072534018,0.03830396220526294,,,,awaiting_independent_review
+snowflake2206,datarade2839,the warren group,not_recalled,0.005374298015513978,0.06939326237765878,,,,awaiting_independent_review
+snowflake2206,datarade2841,the warren group,not_recalled,0.1193977008294672,0.16770379927140175,,,,awaiting_independent_review
+snowflake2206,datarade2840,the warren group,not_recalled,0.288946366336865,0.22432430705363335,,,,awaiting_independent_review
+databricks851,datarade1101,think data group,not_recalled,0.12480080300515763,0.01348993012151077,,,,awaiting_independent_review
+databricks189,datarade1102,think data group,not_recalled,0.133762381638242,0.014286414616679288,,,,awaiting_independent_review
+databricks392,datarade1102,think data group,not_recalled,0.1358392695664136,0.06583938274538775,,,,awaiting_independent_review
+aws868,aws4194,tomorrow.io ®,not_recalled,0.3119244500033698,0.3376127302446374,,,,awaiting_independent_review
+snowflake1641,datarade1712,trademo,not_recalled,0.0,0.030954190036057986,,,,awaiting_independent_review
+aws503,datarade1715,trademo,not_recalled,0.005497668692963442,0.13205729196881677,,,,awaiting_independent_review
+aws1063,datarade1713,trademo,not_recalled,0.008092944502035848,0.08499820254568581,,,,awaiting_independent_review
+aws315,aws3962,tradeweb markets llc,not_recalled,0.2381829486428213,0.4975599370256338,,,,awaiting_independent_review
+aws315,aws3946,tradeweb markets llc,not_recalled,0.26974021289145417,0.4877518142350528,,,,awaiting_independent_review
+aws430,aws3806,tradeweb markets llc,not_recalled,0.23626186215896058,0.4514614590715606,,,,awaiting_independent_review
+snowflake1076,datarade1934,traject data,not_recalled,0.16599968617510924,0.0811393115695224,,,,awaiting_independent_review
+snowflake1081,datarade1934,traject data,not_recalled,0.3269772700110387,0.13805942929918252,,,,awaiting_independent_review
+snowflake1078,datarade1934,traject data,not_recalled,0.14890039155181306,0.06502598152096417,,,,awaiting_independent_review
+aws261,aws4004,transact technology solutions,not_recalled,0.049949842993040276,0.0526161844387365,,,,awaiting_independent_review
+aws548,aws4004,transact technology solutions,not_recalled,0.05861536628904171,0.050428296848104265,,,,awaiting_independent_review
+aws261,aws4054,transact technology solutions,not_recalled,0.0,0.04819753985661707,,,,awaiting_independent_review
+aws329,aws3575,transunion,not_recalled,0.30631849123082855,0.11586331738130891,,,,awaiting_independent_review
+aws585,aws3778,transunion,not_recalled,0.4005368399431613,0.09922079867537076,,,,awaiting_independent_review
+snowflake1192,aws3958,transunion,not_recalled,0.0,0.052871382365643,,,,awaiting_independent_review
+snowflake470,datarade3343,truedata,not_recalled,0.17071299872580412,0.22664125563278417,,,,awaiting_independent_review
+snowflake470,datarade3345,truedata,not_recalled,0.005118509240050331,0.058078138505600466,,,,awaiting_independent_review
+snowflake472,datarade3343,truedata,not_recalled,0.1919769697484884,0.18778070007690173,,,,awaiting_independent_review
+databricks762,datarade628,ultroneous technologies,not_recalled,0.006459710584921626,0.04515407904723604,,,,awaiting_independent_review
+databricks936,datarade629,ultroneous technologies,not_recalled,0.07301630765379795,0.020722820054744993,,,,awaiting_independent_review
+databricks1370,datarade602,ultroneous technologies,not_recalled,0.0063217950011927575,0.036556058433959045,,,,awaiting_independent_review
+snowflake2111,aws5014,umlaut,not_recalled,0.10045643018604954,0.13037396364333598,,,,awaiting_independent_review
+aws962,aws5030,umlaut,not_recalled,0.0,0.5879833332618521,,,,awaiting_independent_review
+aws1104,aws5028,umlaut,not_recalled,0.0,0.6018831223851309,,,,awaiting_independent_review
+aws1040,aws3591,unacast,not_recalled,0.10303265558211504,0.07581290931698371,,,,awaiting_independent_review
+aws940,aws3355,unacast,not_recalled,0.09899397123552889,0.030625277705206785,,,,awaiting_independent_review
+aws1109,aws3591,unacast,not_recalled,0.08759331430449718,0.004784863800818521,,,,awaiting_independent_review
+databricks149,datarade3996,unicourt,not_recalled,0.1285167108525865,0.29602018467602104,,,,awaiting_independent_review
+databricks1821,datarade1942,unicourt,not_recalled,0.24955130149929797,0.10850467854626825,,,,awaiting_independent_review
+databricks117,datarade2004,unicourt,not_recalled,0.28317030883014555,0.1820686091258481,,,,awaiting_independent_review
+aws1804,aws4306,ursa space systems,not_recalled,0.0,0.18231222105968506,,,,awaiting_independent_review
+aws1763,aws4957,ursa space systems,not_recalled,0.0,0.14349653122881864,,,,awaiting_independent_review
+aws1899,aws4306,ursa space systems,not_recalled,0.0,0.18727747674276973,,,,awaiting_independent_review
+snowflake1643,snowflake1656,vaisala xweather,not_recalled,0.0,0.06595597994661817,,,,awaiting_independent_review
+snowflake1643,snowflake1659,vaisala xweather,not_recalled,0.0,0.06830656883928675,,,,awaiting_independent_review
+snowflake1643,snowflake1663,vaisala xweather,not_recalled,0.0,0.06709467296165807,,,,awaiting_independent_review
+snowflake1369,snowflake1367,vantage point consulting,not_recalled,0.0,0.006680321391807054,,,,awaiting_independent_review
+snowflake1369,snowflake1366,vantage point consulting,not_recalled,0.0,0.012226705958984943,,,,awaiting_independent_review
+snowflake1369,snowflake1371,vantage point consulting,not_recalled,0.0,0.0161382830910857,,,,awaiting_independent_review
+snowflake799,datarade2520,venturecap insights,not_recalled,0.0,0.14786722349496695,,,,awaiting_independent_review
+snowflake799,datarade2708,venturecap insights,not_recalled,0.0,0.2156226730593064,,,,awaiting_independent_review
+aws401,aws3783,verisk maplecroft,not_recalled,0.3159359144797496,0.19926213235651244,,,,awaiting_independent_review
+aws294,aws3783,verisk maplecroft,not_recalled,0.08196981475040269,0.06386386129376621,,,,awaiting_independent_review
+aws439,aws3783,verisk maplecroft,not_recalled,0.06602381187118397,0.04994912563805418,,,,awaiting_independent_review
+aws2697,snowflake1860,versed ai,not_recalled,0.28387705692734305,0.16336157573484805,,,,awaiting_independent_review
+snowflake1858,snowflake1860,versed ai,not_recalled,0.28387705692734305,0.18410946353298005,,,,awaiting_independent_review
+databricks562,datarade1815,versium,not_recalled,0.31347520225572645,0.19930673503074353,,,,awaiting_independent_review
+databricks1888,datarade1832,versium,not_recalled,0.30224426624083517,0.11165028038085537,,,,awaiting_independent_review
+databricks858,datarade1825,versium,not_recalled,0.16302156022615924,0.06007987941149082,,,,awaiting_independent_review
+snowflake90,databricks514,vertical knowledge,not_recalled,0.11739113439610098,0.45973542421960417,,,,awaiting_independent_review
+snowflake92,databricks514,vertical knowledge,not_recalled,0.11192525742567433,0.4397615851210104,,,,awaiting_independent_review
+snowflake88,databricks1361,vertical knowledge,not_recalled,0.12458648866872854,0.39867751000567586,,,,awaiting_independent_review
+snowflake137,snowflake136,"weather source, llc",not_recalled,0.10766918824635151,0.2702333703416035,,,,awaiting_independent_review
+snowflake139,snowflake138,"weather source, llc",not_recalled,0.06020860052728888,0.1931596023405076,,,,awaiting_independent_review
+snowflake135,snowflake138,"weather source, llc",not_recalled,0.0703720847752005,0.2454974126694579,,,,awaiting_independent_review
+aws1988,aws4185,weather trends international,not_recalled,0.0,0.05113286638024258,,,,awaiting_independent_review
+aws1988,aws4184,weather trends international,not_recalled,0.04634596495137214,0.06849741601251123,,,,awaiting_independent_review
+aws1988,aws4187,weather trends international,not_recalled,0.03748010971616457,0.06460135227238417,,,,awaiting_independent_review
+databricks69,datarade1551,webautomation,not_recalled,0.060608332822962165,0.05153510894552212,,,,awaiting_independent_review
+databricks89,datarade1552,webautomation,not_recalled,0.19590040244328508,0.38962817019950047,,,,awaiting_independent_review
+databricks718,datarade1506,webautomation,not_recalled,0.041008172716936436,0.19953458163305446,,,,awaiting_independent_review
+snowflake583,snowflake589,wedotech,not_recalled,0.0,0.0020977161738242704,,,,awaiting_independent_review
+snowflake583,snowflake590,wedotech,not_recalled,0.0,0.0020955579110227872,,,,awaiting_independent_review
+snowflake583,snowflake588,wedotech,not_recalled,0.0,0.0021042368942196044,,,,awaiting_independent_review
+snowflake734,datarade106,wetter.com,not_recalled,0.16966709385949022,0.08734189063440374,,,,awaiting_independent_review
+snowflake733,datarade1564,wetter.com,not_recalled,0.0,0.0926120747093582,,,,awaiting_independent_review
+snowflake735,datarade115,wetter.com,not_recalled,0.004197513086519792,0.009982161047238867,,,,awaiting_independent_review
+aws576,aws3302,windfall,not_recalled,0.0,0.45936618527641454,,,,awaiting_independent_review
+aws290,aws4360,winima,not_recalled,0.0,0.0019390339713308805,,,,awaiting_independent_review
+snowflake916,datarade2965,woodseer global,not_recalled,0.31985766086397033,0.22590963482353307,,,,awaiting_independent_review
+snowflake55,aws3992,xignite,not_recalled,0.0,0.26837678775130486,,,,awaiting_independent_review
+aws465,aws4142,xignite,not_recalled,0.14431684603630843,0.6807404606820365,,,,awaiting_independent_review
+aws465,aws3992,xignite,not_recalled,0.14595230128852216,0.6820023491237798,,,,awaiting_independent_review
+snowflake184,snowflake186,yes energy,not_recalled,0.3114628437730186,0.12849699756939834,,,,awaiting_independent_review
+snowflake183,snowflake186,yes energy,not_recalled,0.004650494479319707,0.09777573387557233,,,,awaiting_independent_review
+databricks1007,databricks584,yobi ai,not_recalled,0.05369124888750624,0.11949543300868411,,,,awaiting_independent_review
+databricks1007,databricks1933,yobi ai,not_recalled,0.0,0.1070323278289767,,,,awaiting_independent_review
+databricks643,datarade1420,datastream group,C,0.6573501165325453,0.09226912396851165,pending,Consumer Marketing 与 Third-Party Audience 范围关系不明,title,awaiting_independent_review
+databricks1510,datarade511,point topic,C,0.8675434199845369,0.97844166034656,pending,标题截断与更新周期描述差异需进一步核对,title,awaiting_independent_review

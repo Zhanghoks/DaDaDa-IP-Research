@@ -3,7 +3,7 @@ from pathlib import Path
 from sklearn.linear_model import LogisticRegression
 import scipy.stats as st
 from paths import result_file
-def read(n):return pd.read_csv(result_file(n))
+def read(n):return pd.read_csv(result_file(n),low_memory=False)
 def save(d,n):d.to_csv(result_file(n),index=False)
 x,q,a=map(read,['international','pairs','api'])
 rows=[];diag=[]
@@ -30,11 +30,17 @@ def fit(name,z,form,typ='linear',w=None,cl=True):
  for t,b,s,v in zip(m.params.index,m.params,se,p):
   rows.append([name,t,b,s,v,b-crit*s,b+crit*s,len(z),z.provider.nunique(),z.provider.isna().sum(),r2,form,typ,w,'provider' if cl else {'Q50':'kernel','Huber':'H1'}.get(typ,'HC3')])
  return m,cov
-h=x.query('free==0 and other>0');j=x[x.h3]
+hpool=x.query('free==0 and other>0');h=hpool[hpool.trial.notna()];j=x[x.h3]
 for v in ['share','otherAny']:fit('H1'+v,h,'trial~'+v+'+scale+C(market)+C(category)')
+for label,column in [('H1pending0','trial_all_zero'),('H1pending1','trial_all_one')]:
+ fit(label,hpool.assign(trial=hpool[column]),'trial~share+scale+C(market)+C(category)')
 for label,t in [('H3',j),('annual',j[j.price_mode=='subscription']),('once',j[j.price_mode=='one-off'])]:
  fit(label,t,'lnP~trial+scale+C(market)+C(category)+C(price_mode)')
 fit('H3FE',j,'lnP~trial+C(provider)+C(market)+C(category)+C(price_mode)')
+for label,column in [('H3pending0','trial_all_zero'),('H3pending1','trial_all_one')]:
+ pool=x[x.h3_price]
+ fit(label,pool.assign(trial=pool[column]),'lnP~trial+scale+C(market)+C(category)+C(price_mode)')
+fit('H3broad',x[x.h3_broad&x.trial.notna()],'lnP~trial+scale+C(market)+C(category)+C(price_mode)')
 q['retail']=q.category.str.startswith('Retail').astype(int);q['net']=q.fcount6-q.pcount6;q['nona']=q.fcount6-q.fAUTHENTICITY
 base='~same+flength+plength+scale+width+retail'
 fe='~same+flength+plength+scale+width+C(fmarket)+C(pmarket)+C(category)'
@@ -43,7 +49,7 @@ for label,z,v,w in [('H2',q,'fcount6','weight'),('unit',q,'fcount6',None),('noMa
  fit(label,z,v+base,'Poisson',w)
 fit('noMaskLinear',q,'nona'+fe,w='weight')
 fit('platformP' ,q,'fcount6'+base+'+C(fmarket)+C(pmarket)','Poisson','weight')
-for v in ['fcount6','fexplicit','net']:fit('FE'+v,q,v+fe,w='weight')
+for v in ['fcount6','fexplicit','net','exclusive6']:fit('FE'+v,q,v+fe,w='weight')
 z=q.dropna(subset=['dist','alt']).copy()
 Z=pd.get_dummies(z[['flength','plength','width','scale','category','fmarket','pmarket']],dtype=float)
 prob=LogisticRegression(max_iter=3000).fit(Z,z.same).predict_proba(Z)[:,1]
@@ -77,7 +83,8 @@ for i in range(len(a)):
 save(pd.DataFrame(loo,columns=['excluded','rank','RawRecord']),'loo')
 a['cell']=a.market+'-'+a.task
 fit('overlap',a[a.overlap],'lnP~RawRecord+C(cell)',cl=False)
-fit('BJ',a[a.market=='beijing'],form)
+# In Beijing-only data Score is fully absorbed by task indicators.
+fit('BJ',a[a.market=='beijing'],form.replace('+Score',''))
 rng=np.random.default_rng(42);bs=[]
 for _ in range(999):
  i=rng.integers(len(a),size=len(a));b,_,rank,_=np.linalg.lstsq(X[i],y[i],rcond=None)

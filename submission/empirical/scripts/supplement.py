@@ -17,7 +17,7 @@ for _ in range(999):
 save(pd.DataFrame(bs,columns=X.columns),'bootstrap_median')
 fields=['GRANULARITY','TEMPORAL','VOLUME','AUTHENTICITY','GEOGRAPHIC','FRESHNESS']
 stats=[];cats=[]
-for key,z,vs,groups in [('commercial',x[x.free==0],['trial','share','scale','length'],['market','status','category']),('H3',x[x.h3],['price','trial','lnP'],['market','price_mode','category']),('pairs',q,['same','fexplicit','fcount6','pcount6','dist','alt','flicense','plicense']+['f'+k for k in fields],['fmarket','pmarket']),('api',a,['Price','lnP','RawRecord','Score','Reason','Interval','BinaryResult','Class'],['market','G','task','flags']),('international',x,['license','Internal','Evaluation','Redistribution','Commercial','Training'],['market'])]:
+for key,z,vs,groups in [('commercial',x[x.free==0],['trial','share','scale','length'],['market','status','category']),('H3',x[x.h3],['price','trial','lnP'],['market','price_mode','category']),('pairs',q,['same','fexplicit','fcount6','pcount6','dist','alt','flicense','plicense']+['f'+k for k in fields],['fmarket','pmarket']),('api',a,['Price','lnP','RawRecord','Score','Reason','Interval','BinaryResult','Class'],['market','G','task','flags']),('international',x,['license','Internal','Evaluation','Redistribution','Commercial','Training','Derivative','Download','Query'],['market'])]:
  for v in vs:
   s=z[v];stats.append([key,v,len(s),s.count(),s.mean(),s.std(),s.median(),s.min(),s.max(),s.isna().mean()])
  for v in groups:
@@ -29,7 +29,7 @@ save(pd.crosstab(q.fmarket,q.pmarket,margins=True).reset_index(),'matrix')
 save(a.groupby(['market','G']).Price.agg(['size','mean','median','std','min','max']).reset_index(),'api_prices')
 save(a.groupby(['market','task','RawRecord']).Price.agg(['size','median','mean']).reset_index(),'support')
 save(q.groupby(['f'+k for k in fields]).size().reset_index(name='N'),'combinations')
-save(c[c.fid.isin(['aws1767','databricks836'])&c.pid.isin(['aws4332','datarade1251'])].assign(reason='country mismatch'),'mismatch')
+save(c[c.decision.eq('rejected')].copy(),'mismatch')
 near=[]
 for i,j in [(20,22),(21,28),(31,29),(49,120),(111,112)]:
  b,t=[a.set_index('id').loc['beijing'+str(h)] for h in [i,j]]

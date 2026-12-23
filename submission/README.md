@@ -20,7 +20,7 @@
 | empirical/results/diagnostics/ | Poisson 数值诊断、共同支持、高杠杆与逐项删除结果 |
 | empirical/figures/ | 同源绘图的 PDF 矢量、SVG、PNG 三种格式 |
 | empirical/design.md、design.sha256 | 分析规格说明与关键脚本摘要 |
-| empirical/results.sha256 | 26 份正式 CSV 的摘要清单 |
+| empirical/results.sha256 | 28 份正式 CSV 的摘要清单 |
 | research/ | [审计报告](research/audit.md)、文献核验元数据、[验收报告](research/验收.md) |
 
 ## 修改论文
@@ -59,3 +59,9 @@ Notebook 可在 empirical/notebooks 直接打开并依次执行。REBUILD=False 
 唯一数据输入为固定版本的 raw_data 与 preprocess_data 各九份 CSV。prepare.py 对工作区文件与 git show 逐字节比对，以原始行号恢复记录来源。H1/H3 按商业 id 去重。H2 以版本对为单位，同一族权重合计一。H4 在任务与市场内作加性调整，overlap 规格仅比较同交易所同任务内的两组。coefficients.csv 含全部规格公式、方差估计与拟合度，Poisson 的 platformP 和 noMask 仅为数值诊断。
 
 没有独立双人标注，不能估计人工配对准确率、召回率及一致性。API 任务筛选采用固定记录清单和原文证据，严格同源且同授权的配对为零，near.csv 仅展示近似案例。附录 B 的个人贡献归属依委托暂缓。文献元数据保存在 research/crossref.json。分析不调用外部数据服务。
+
+## 实证有效性修订（基线 354402e）
+
+本轮全量审计覆盖 290 项北京、浙江正价按次候选。任务、输出、排除原因及原始文本定位保存在 empirical/api_adjudication.csv，价格在任务及输出判定之后关联。辅助审读不是独立人工双标。empirical/pair_assisted_review.csv 记录固定种子抽取样本及低文本相似 A 级候选的辅助核查；正式候选和独立复核材料分别见 candidates.csv 和 pair_qc.csv。trial_state 区分规则确认、待定、未观察与免费挂牌，主模型排除待定；rights.csv 按用途保留明确许可的极性及未知状态。价格主样本核验单一收费及原价重算。历史版本的结果与判断保留于 Git 基线。
+
+`make test` 默认读取正式摘要清单并检查当前产物，不会更新期望值。新一轮有效分析变更后，在核查新结果及论文的前提下，可明确使用 `python run.py --refresh-baseline` 生成新的已验收摘要。CI 运行时先校验已检出的摘要，独立保存提交中的结果，随后重算并比较分类值和稳定数值（相对误差 1e-6、绝对误差 1e-8）。对已明确分离的计数诊断仅检查规格、样本及病态条件，避免赋予其数值推断意义。公开数据来源与适用第三方许可见 [research/licenses](research/licenses/README.md)。
