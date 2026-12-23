@@ -10,6 +10,7 @@ from paths import DATASET, EMPIRICAL, result_file
 review = pd.read_csv(EMPIRICAL / "api_adjudication.csv", keep_default_na=False).set_index("id")
 assert review.index.is_unique
 seen = set()
+listing_signatures = {}
 rows = []
 for market in ["beijing", "zhejiang"]:
     raw = pd.read_csv(DATASET / "DaDaDa/data/raw_data" / (market + ".csv")).fillna("")
@@ -18,7 +19,7 @@ for market in ["beijing", "zhejiang"]:
         is_api = record.get("type", record.get("data_type")) in ["API数据", "API"]
         match = re.fullmatch(r"(\d+(?:\.\d+)?)元/次", record["price"].strip())
         price = float(match[1]) if match else np.nan
-        task = flags = locator = evidence_digest = review_source = ""
+        task = flags = locator = evidence_digest = review_source = duplicate_of = ""
         if not is_api:
             decision, reason = "非API", "原始商品类型未明确为 API"
         elif not match or price <= 0:
@@ -37,12 +38,24 @@ for market in ["beijing", "zhejiang"]:
             locator = f"{listing_id}:{adjudication.evidence_locator}"
             evidence_digest = adjudication.evidence_sha256
             review_source = adjudication.review_source
+            # Exact raw content and price duplicates represent the same
+            # documented offer. Distinct prices or response schemas survive.
+            # Do not establish cross-provider identity for missing providers.
+            provider = record.get("company_name", "").strip()
+            if decision == "入样" and provider:
+                signature = (market, provider, record["title"], price, evidence_digest)
+                if signature in listing_signatures:
+                    duplicate_of = listing_signatures[signature]
+                    decision = "重复挂牌"
+                    reason = f"供方、标题、金额及说明与 {duplicate_of} 完全一致"
+                else:
+                    listing_signatures[signature] = listing_id
         rows.append(dict(
             id=listing_id, market=market, title=record["title"],
             provider=record.get("company_name", ""), price0=record["price"], Price=price,
             filter=decision, task=task, flags=flags, evidence=reason,
             evidence_locator=locator, evidence_sha256=evidence_digest,
-            review_source=review_source,
+            review_source=review_source, duplicate_of=duplicate_of,
         ))
 assert seen == set(review.index), "Review ledger must cover every eligible candidate"
 screen = pd.DataFrame(rows)

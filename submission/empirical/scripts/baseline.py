@@ -1,5 +1,6 @@
 """Read-only digest verification, explicit snapshot creation, and portable comparison."""
 import hashlib
+import re
 from pathlib import Path
 
 import numpy as np
@@ -16,11 +17,19 @@ def digest(path):
 
 def check_digests(manifest, root):
     mismatches = []
+    recorded = set()
     for line in manifest.read_text().splitlines():
         expected, relative = line.split(maxsplit=1)
+        if not re.fullmatch(r"[0-9a-f]{64}", expected) or relative in recorded:
+            raise RuntimeError(f"Invalid or duplicate baseline entry: {relative}")
+        recorded.add(relative)
         path = root / relative
         if not path.is_file() or digest(path) != expected:
             mismatches.append(relative)
+    if manifest.resolve() == MANIFEST.resolve():
+        required = {str(path.relative_to(SUBMISSION)) for path in RESULT_FILES.values()}
+        if recorded != required:
+            raise RuntimeError(f"Incomplete baseline inventory: missing {sorted(required-recorded)}, extra {sorted(recorded-required)}")
     if mismatches:
         raise RuntimeError("Result digest mismatch:\n" + "\n".join(mismatches))
 

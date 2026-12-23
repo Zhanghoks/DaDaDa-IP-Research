@@ -39,7 +39,7 @@ b.update(
  ageAuth=int((q.fAUTHENTICITY.eq(1)&q.pAUTHENTICITY.eq(1)).sum()),
  ipwExtreme=int(((z.propensity<.05)|(z.propensity>.95)).sum()), ipwn=len(z),
  apiNonTask=int(s['filter'].eq('非目标任务').sum()), apiUnknown=int(s['filter'].eq('输出证据不足').sum()),
- apiConflict=int(s['filter'].eq('任务与响应冲突').sum()),
+ apiConflict=int(s['filter'].eq('任务与响应冲突').sum()), apiDuplicate=int(s['filter'].eq('重复挂牌').sum()),
  hatTitle=a.loc[a.hat.idxmax(),'title'], hatId=a.loc[a.hat.idxmax(),'id'],
  medianBootN=len(bm), h4b=f(h4.b), h4p=f(h4.p), h4cluster=f(r('BJ','RawRecord').b),
  h4providerMissing=int(a.provider.isna().sum()), h4ovci=ci(r('overlap','RawRecord')),
@@ -58,7 +58,7 @@ b['fig2']='![图 2　两地按次挂牌价在各交付类型内的分布](../emp
 b['gtable']=t('表 8　按交易所和交付类型划分的挂牌价格','交易所/类型/项数/均值/中位数/最小值/最大值',[[names[i.market],i.G,i['size'],*[f(i[k]) for k in ['mean','median','min','max']]] for _,i in read('api_prices').iterrows()],f'N = {len(a)}，单位为元／次。未观察的交易所×类型组合不补零。')
 b['h4tab']=reg('表 9　金融接口输出与按次挂牌价对数',[(label,'H4',k) for label,k in zip(['明细','评分','不一致原因','区间'],['RawRecord','Score','Reason','Interval'])]+[('核验判断¹','binary','BinaryResult')],'OLS，HC3，含交易所和任务固定效应，参照北京、个人信贷及相应特征未命中。¹ 另在上述模型加入核验判断。拟合为 R²，供方只统计名称可见者。')
 b['near']=t('表 10　同一供应商相近任务的简详版对照','任务/详版行/简版行/详价/简价/价差',[[lab,i.detail,i.simple,f(i.P_detail),f(i.P_simple),f(i.delta)] for lab,i in zip(['移动三要素','联通三要素','电信三要素','银行卡四要素','企业法人四要素'],near.itertuples())],f'北京原始表 {len(near)} 组，详减简，元／次。均未计入严格配对。')
-b['flow']=t('表 D1　接口记录筛选去向','市场/非接口/非正按次或缺价/非目标/证据不足/冲突/入样',[[names[k],*[sum(g['filter']==v) for v in ['非API','非正元次或缺价','非目标任务','输出证据不足','任务与响应冲突','入样']]] for k,g in s.groupby('market')],f'两地原始记录合计 {len(s)} 条。')
+b['flow']=t('表 D1　接口记录筛选去向','市场/非接口/非正按次或缺价/非目标/证据不足/冲突/重复/入样',[[names[k],*[sum(g['filter']==v) for v in ['非API','非正元次或缺价','非目标任务','输出证据不足','任务与响应冲突','重复挂牌','入样']]] for k,g in s.groupby('market')],f'两地原始记录合计 {len(s)} 条。')
 rights=read('rights').drop_duplicates(['id','right','state'])
 b['rightsTable']=t('表 F5　国际挂牌的使用许可状态覆盖','用途/允许/禁止/附条件/未知',[[name,*[int((group.state==state).sum()) for state in ['allowed','prohibited','conditional','unknown']]] for name,group in rights.groupby('right')],f'每类分母均为 {len(x):,} 条。仅根据可定位文字编码。')
 

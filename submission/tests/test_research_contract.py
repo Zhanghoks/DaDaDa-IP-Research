@@ -81,3 +81,10 @@ def test_disclosure_review_examples():
     for record in review.itertuples():
         hits = evidence[(evidence.id == record.id) & (evidence.code == record.code)]
         assert record.expected_phrase_disposition in set(hits.decision), record.id
+
+
+def test_identical_api_listing_is_audited_once():
+    screen = table("api_screen").set_index("id")
+    assert screen.loc["beijing27","filter"] == "重复挂牌"
+    assert screen.loc["beijing27","duplicate_of"] == "beijing26"
+    assert {"beijing24","beijing26"}.issubset(set(table("api").id))
