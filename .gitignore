@@ -1,21 +1,48 @@
+# Local environments and tool state. The paper, its sources, and the
+# committed empirical results stay in the repository.
 .venv/
+venv/
+.env
 .remember/
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
-.DS_Store
-manuscript/*.aux
-manuscript/*.log
-manuscript/*.out
-manuscript/*.toc
-manuscript/*.synctex.gz
-manuscript/*.fls
-manuscript/*.fdb_latexmk
-outputs/runs/*_cleancheck/
+.coverage
+htmlcov/
+node_modules/
 
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Office lock files created while a document is open
+~$*
+
+# LaTeX intermediates. The delivered PDF is submission/manuscript/paper.pdf.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
 submission/manuscript/build/
 
-# Local historical snapshots and generated distribution bundle
+# Local history and distribution bundles. They are not the paper.
 /archive/
-/DaDaDa-课程论文与复现材料.zip
+*.zip
