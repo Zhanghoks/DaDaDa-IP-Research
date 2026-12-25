@@ -48,7 +48,7 @@ b.update(
 for (mode,tr),g in j.groupby(['price_mode','trial']):b[mode[:3]+str(int(tr))]=n(int(g.price.median()))
 b['audit']=t('表 1　九个市场原始规模与标准化挂牌的价格状态','市场/原始/免费/正价/面议/缺失/歧义/标准化',[[names[i.market],len(l) if i.market=='All' else (l.market==i.market).sum(),i.free,i.positive,i.negotiation,i.missing,i.ambiguous,i.All] for i in read('audit_counts').itertuples()],'各状态互斥，单位为条。正价沿用原币种与计价口径，仅汇总数量。')
 b['levels']=t('表 2　候选版本的证据分层','等级/候选对数/规则确认/待定/明确冲突',[[k,(c.level==k).sum(),((c.level==k)&c.decision.eq('confirmed_rule')).sum(),((c.level==k)&c.decision.eq('pending')).sum(),((c.level==k)&c.decision.eq('rejected')).sum()] for k in 'ABCUF'],f'召回 {len(c):,} 对。固定种子复核材料共 {b["qc"]} 对，含未召回项。规则分层与独立人工裁定相互区别。')
-b['markets']=t('表 3　国际市场的供给与配对流向','市场/有效/商业/免费/供方/同端/跨端/被配',[[names[k],len(g),len(g)-g.free.sum(),g.free.sum(),g.provider.nunique(),(p.fmarket==k).sum(),(o.fmarket==k).sum(),g.trial.sum()] for k,g in x.groupby('market')],'同端、跨端按免费入口计对，被配为有试用的商业挂牌数。供方跨市场可重复。AWS 全称 AWS Data Exchange。')
+b['markets']=t('表 3　国际市场的供给与配对流向','市场/有效/商业/免费/供方/同端/跨端/被配',[[names[k],len(g),len(g)-g.free.sum(),g.free.sum(),g.provider.nunique(),(p.fmarket==k).sum(),(o.fmarket==k).sum(),int(g.trial.sum())] for k,g in x.groupby('market')],'同端、跨端按免费入口计对，被配为有试用的商业挂牌数。供方跨市场可重复。AWS 全称 AWS Data Exchange。')
 b['h1tab']=reg('表 4　其他产品族免费供给与试用匹配概率',[('免费族占比','H1share','share'),('另有免费族','H1otherAny','otherAny'),('待定全置0','H1pending0','share'),('待定全置1','H1pending1','share')],'各行分别为线性概率模型，含规模、市场与类别固定效应，参照 AWS、汽车类。供应商聚类，拟合为 R²。')
 b['dimensions']=t('表 5　两端描述的维度命中与渠道分布','声明类别/同平台免费/跨平台免费/免费合计/商业合计',[[label,p['f'+k].sum(),o['f'+k].sum(),q['f'+k].sum(),q['p'+k].sum()] for k,label in zip(['GRANULARITY','TEMPORAL','VOLUME','AUTHENTICITY','GEOGRAPHIC','FRESHNESS','explicit'],['字段','时间','容量','脱敏或合成','地域','更新','至少一项'])],f'按 {len(q)} 对计次，同平台 {len(p)} 对，跨平台 {len(o)} 对。单对可命中多类。')
 b['h2tab']=reg('表 6　同平台与免费端公开声明的条件关联',[(lab,k,'same') for lab,k in zip(['计数基准','逐对等权','平台线性','至少一类','版本内净差','去真实性','免费端独有'],['H2','unit','FEfcount6','FEfexplicit','FEnet','noMaskLinear','FEexclusive6'])],'各行均列同平台相对跨平台的系数。前两行 Poisson，无平台效应，拟合为偏差解释率。其余为两端平台及类别固定效应线性模型，拟合为 R²。除逐对等权外族等权，供应商聚类。')
@@ -111,6 +111,11 @@ b['examples']=t('表 G1　目录短语与业务含义','原始记录/原文节�
 ['zhejiang62','type｜ Number｜ 验证结果','G1，复查原遗漏'],
 ['beijing18','value: 在网时长区间','标题任务与响应冲突，排除']
 ],'来自国际描述、北京详情和浙江接口说明。标点及空白依排版规范化，样例不包含调用者个人标识。')
+b['synthesis']=t('表 11　三层信息边界、实证证据、法律保护依据与治理抓手对照','信息边界/本文实证证据/对应法律与制度依据/供方与平台治理抓手',[
+['披露边界（交易前）',f'试用供给呈跨族聚集（其他族免费比例每增十个百分点，匹配率增 {b["h1pp"]} 个百分点）；同平台限制声明高于跨平台但控平台后区间含零，{b["ageAuth"]} 对两端共现脱敏声明；试用与商业报价在合并及供应商内估计均含零','《反不正当竞争法》第 10 条（秘密性与合理保密措施覆盖范围）；《数据二十条》（持有与经营环节区分）','逐项列示试用版与商业版在时效、容量、更新上的差异，跨渠道绑定统一版本标识，明确共有脱敏条款不因付费而解除'],
+['交付边界（履约时）',f'金融按次接口 {b["A"]} 项中，明细记录相对无明细的条件价格比 {b["h4ratio"]}（区间 {b["h4ci"]}）；同供方简详版邻近案例价差不一，浙江反例显示简详版响应均含 unmatched 字段','《著作权法》第 3、15 条（事实与汇编独创性区分）；《反不正当竞争法》第 13 条（技术管理措施与不正当获取边界）；《个保法》第 6、24 条','区分文档字段、默认返回、须另授权与可空状态，分别展示成功、查无与不一致样例，为申诉纠错保留受控解释路径'],
+['使用边界（取得后）',f'{b["intl"]} 条国际有效挂牌中仅 {b["license"]} 条（0.6%）可定位明示许可，规则确认试用页仅 {b["licq"]} 对命中，模型训练用途的允许与禁止声明均为 0','《民法典》第 465、496 条（合同相对性与格式条款提示说明义务）；《数据安全法》第 21、33 条（分类分级与中介核验）','在订约前显性拆分评估、内部使用、再分发与模型训练授权，留存版本化条款快照，避免将公开目录静默推定为概括许可']
+],'综合研究一、研究二与附录表 F5 整理，旨在对应实证观察与法律审查要点，不构成对个案合规的直接认定。')
 text='\n\n'.join(p.read_text().strip() for p in sorted(MARKDOWN.glob('[0-9][0-9]_*.md')))+'\n'
 out=re.sub(r'\{\{(\w+)\}\}',lambda m:str(b[m[1]]),text)
 values_text=json.dumps({k:str(v) for k,v in b.items() if '\n' not in str(v)},ensure_ascii=False,indent=2)
@@ -122,4 +127,4 @@ if '--check' in sys.argv:
 (RESULTS / 'values.json').write_text(values_text)
 for left,right,name in [('附录 A','附录 B','A'),('附录 B','附录 C','B')]:
  (MANUSCRIPT / ('appendix'+name+'.md')).write_text(('# '+out.split('# '+left)[1].split('# '+right)[0].join([left,''])).rstrip()+'\n')
-(RESEARCH / 'audit.md').write_text('# DaDaDa 原始数据与样本审计\n\n## 1　价格与记录流转\n\n'+out.split('## 4.1')[1].split('\n\n',1)[1].split('## 4.3')[0].replace('## 4.2','## 2')+'## 3　国际版本\n\n'+out.split('## 5.1')[1].split('\n\n',1)[1].split('将当前产品族')[0]+'## 4　接口筛选\n\n'+out.split('# 附录 D')[1].split('\n\n',1)[1].split('# 附录 E')[0]+'\n'+b['gtable']+'\n\n## 5　九个市场的原始行与标准化记录\n\n'+t('表 S1　平台名称及官方去重规模','文件名/原始记录/标准化/差额',[[k+'.csv',len(g),(u.market==k).sum(),len(g)-(u.market==k).sum()] for k,g in l.groupby('market')],'以 CSV 记录为单位。详细原始网址对应见 audit.csv 与 lineage.csv。'))
+(RESEARCH / 'audit.md').write_text('# DaDaDa 原始数据与样本审计\n\n## 1　价格与记录流转\n\n'+out.split('## 4.1')[1].split('\n\n',1)[1].split('## 4.3')[0].replace('## 4.2','## 2')+'## 3　国际版本\n\n'+out.split('## 5.1')[1].split('\n\n',1)[1].split('将当前产品族')[0]+'\n\n## 4　接口筛选\n\n'+out.split('# 附录 D')[1].split('\n\n',1)[1].split('# 附录 E')[0]+'\n'+b['gtable']+'\n\n## 5　九个市场的原始行与标准化记录\n\n'+t('表 S1　平台名称及官方去重规模','文件名/原始记录/标准化/差额',[[k+'.csv',len(g),(u.market==k).sum(),len(g)-(u.market==k).sum()] for k,g in l.groupby('market')],'以 CSV 记录为单位。详细原始网址对应见 audit.csv 与 lineage.csv。'))

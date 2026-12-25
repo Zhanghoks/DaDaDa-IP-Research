@@ -38,6 +38,8 @@ def inline(text):
 
 
 def table_widths(title, count):
+    if title.startswith("表 11"):
+        return [15, 30, 27, 28]
     if title.startswith("表 E2"):
         return [21, 10, 12, 12, 11, 9, 15, 10]
     if title.startswith("表 D") and count == 5:
@@ -63,7 +65,7 @@ def render_table(title, contents, note):
     assert all(len(row) == count for row in rows), title
     spec = "@{}"
     for index, width in enumerate(table_widths(title, count)):
-        align = r"\RaggedRight" if index == 0 or count == 3 or (count == 4 and index == 1) else r"\Centering"
+        align = r"\RaggedRight" if index == 0 or count == 3 or title.startswith("表 11") or (count == 4 and index == 1) else r"\Centering"
         spec += ">{"+align+r"\arraybackslash}p{\dimexpr"+f"{width/100:.2f}\\linewidth-2\\tabcolsep\\relax"+"}"
     spec += "@{}"
 

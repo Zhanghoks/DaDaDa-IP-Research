@@ -22,6 +22,7 @@
 | empirical/design.md、design.sha256 | 分析规格说明与关键脚本摘要 |
 | empirical/results.sha256 | 28 份正式 CSV 的摘要清单 |
 | research/ | [审计报告](research/audit.md)、文献核验元数据、[验收报告](research/验收.md) |
+| presentation/ | 课堂汇报：10 分钟幻灯片与讲稿，15 分钟幻灯片 |
 
 ## 修改论文
 

@@ -30,7 +30,7 @@ Teece, D. J. (1986). Profiting from technological innovation: Implications for i
 
 ZJU-DIVER. (2026). *DaDaDa: A dataset for data products in data marketplaces* [Data set]. GitHub. https://github.com/ZJU-DIVER/DaDaDa/tree/ead4f7f88f22933fcdc3a8bf2f239294a6cb6c3c
 
-全国人民代表大会（2020）。《中华人民共和国民法典》第465、496条。https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_20cf1a2e1b854924b5caa744c8045d1f.html1
+全国人民代表大会（2020）。《中华人民共和国民法典》第465、496条。https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_20cf1a2e1b854924b5caa744c8045d1f.html
 
 全国人民代表大会常务委员会（2020）。《中华人民共和国著作权法》第3、15条。https://wb.flk.npc.gov.cn/flfg/PDF/3d00c03d87cf4863878081a3e1b54638.pdf
 

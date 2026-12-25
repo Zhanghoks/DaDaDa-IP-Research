@@ -7,6 +7,7 @@
 - [完整 Markdown](submission/manuscript/paper.md)
 - [逐章 Markdown 源文件](submission/manuscript/markdown/)
 - [LaTeX 主文件](submission/manuscript/main.tex) · [论文 PDF](submission/manuscript/paper.pdf) · [Word](submission/manuscript/paper.docx)
+- [课堂汇报](submission/presentation/)：10 分钟幻灯片与讲稿，另有 15 分钟幻灯片
 - [实证 Notebook](submission/empirical/notebooks/analysis.ipynb)
 - [实证结果目录](submission/empirical/results/) · [审计报告](submission/research/audit.md)
 - [逐项验收](submission/research/验收.md)
